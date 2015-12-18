@@ -1,0 +1,5 @@
+* [apytram Wiki Home](Home)
+* [Installing apytram](Installing apytram)
+    * [Dependencies](Dependencies)
+    * [How to get apytram?](How to get apytram?)
+* [How does apytram work?](How does apytram work?)
