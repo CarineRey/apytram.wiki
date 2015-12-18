@@ -1,0 +1,65 @@
+# Basic use
+
+### Using the included example (Nucleotide query)
+This example is included in the apytram directory. It should run in about a dozen seconds.
+Code must be executed in the parent directory of apytram. Before running this example, check that all dependencies are checked.
+
+```bash
+export OUT="exec_example"
+apytram/apytram.py -d $OUT/db/examplefq \
+             -dt paired \
+             -fq apytram/example/example_db.fastq \
+             -q apytram/example/ref_gene.fasta \
+             -out $OUT/apytram \
+             -log $OUT/apytram.log \
+             --plot \
+             --plot_ali 
+```
+
+### How to get help?
+```sh
+/apytram_path/apytram.py -h
+```
+
+### Simplest use
+```sh
+./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name
+```
+
+### Change the number of threads
+```sh
+./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -threads $nb_threads
+```
+
+### Access to tempory files
+```sh
+./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -tmp $tmp_directory_name
+```
+
+### Database building only
+```sh
+./apytram.py -d $db_name -t $db_type -fq $fastq_name
+```
+
+### Use of the final filter
+*    If you want to keep only reconstructed sequences which have a length superior to **X percent** of the reference sequence:
+    ```sh
+    ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X
+    ```
+    
+*    If you want to keep only reconstructed sequences which have a identity percentage superior to Y with the reference sequence on the length of their alignment:
+    ```sh
+    ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -fid Y
+    ```
+    
+*    If you want to keep only reconstructed sequences which align on the reference on a length superior to **Z percent** of the reference sequence:
+    ```sh
+    ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -fmal Z
+    
+    ```
+    
+*   If you want to combine all these things:
+    ```sh
+    ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X -fid Y -fmal Z
+    
+    ```
