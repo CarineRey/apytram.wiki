@@ -2,4 +2,4 @@
 * [Installing apytram](Installing apytram)
     * [Dependencies](Dependencies)
     * [Get apytram](Get apytram)
-* [How does apytram work?](How does apytram work?)
+* [How does apytram work?](How-does-apytram-work%3F)
