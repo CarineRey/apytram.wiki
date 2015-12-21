@@ -12,7 +12,7 @@ This software is inspired from aTRAM (see References) but was implemented in Pyt
 
 ## Why use apytram?
 
-apytram allows assembling sequences from RNA-seq data (paired-end or not) using a reference homologous sequence, possibly coming from a different species.
+apytram allows assembling sequences from RNA-seq data (paired-end or not) using one or more reference homologous sequences, possibly coming from a different species.
 
 ## Quick start
 
