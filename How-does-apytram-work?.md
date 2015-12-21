@@ -94,3 +94,7 @@ Finally, output files are writen:
 *    `$OUTPUT_PREFIX`**.ali.png**:
 
       A figure representing the alignment of all reconstructed sequences which pass the final filter on the query. White represents a gap, blue a base of the reference, green an identical base of the reference in a reconstructed sequence, red a different base of the reference and yellow a base corresponding to a gap in the reference.
+
+*    `$OUTPUT_PREFIX`**.ali.fasta**:
+
+      Alignment which is used to generate the `$OUTPUT_PREFIX`**.ali.png** file
