@@ -60,7 +60,7 @@ If you want to restart a job, you can using the -i_start option only if you have
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X
     ```
     
-*    If you want to keep only reconstructed sequences which have a identity percentage superior to Y with the reference sequence on the length of their alignment:
+*    If you want to keep only reconstructed sequences which have a identity percentage superior to **Y** with the reference sequence on the length of their alignment:
     ```sh
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -fid Y
     ```
