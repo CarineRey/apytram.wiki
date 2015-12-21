@@ -43,6 +43,12 @@ If you use the -tmp option, temporary files will not be deleted at the end of th
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -tmp $tmp_directory_name
 ```
 
+### Restart a job
+If you want to restart a job, you can using the -i_start option only if you have given the -tmp option for the job you want to restart.
+```sh
+./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -tmp $tmp_directory_name -i_start X
+```
+
 ### Database building only
 ```sh
 ./apytram.py -d $db_name -t $db_type -fq $fastq_name
