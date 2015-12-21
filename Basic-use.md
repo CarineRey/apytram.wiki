@@ -23,17 +23,24 @@ apytram/apytram.py -d $OUT/db/examplefq \
 
 ### Simplest use
 ```sh
-./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name
+./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name
 ```
 
 ### Change the number of threads
 ```sh
-./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -threads $nb_threads
+./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -threads $nb_threads
 ```
 
-### Access to tempory files
+### Increase the limit time
+apytram does not become a new iteration if the limit time given by the -time_max option is attained (7200 seconds by defaut).
 ```sh
-./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -tmp $tmp_directory_name
+./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -time_max X
+```
+
+### Access to temporary files
+If you use the -tmp option, temporary files will not be deleted at the end of the job.
+```sh
+./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -tmp $tmp_directory_name
 ```
 
 ### Database building only
