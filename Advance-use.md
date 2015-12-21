@@ -4,13 +4,14 @@ For the moment, it is the help message.
 ```
 usage: apytram.py [-h] [--version] -d DATABASE -dt {single,paired} [-fa FASTA]
                   [-fq FASTQ] [-q QUERY] [-pep QUERY_PEP] [-i ITERATION_MAX]
-                  [-out OUTPUT_PREFIX] [-log LOG] [-tmp TMP]
-                  [--keep_iterations] [--no_best_file] [--no_last_iter_file]
-                  [--stats] [--plot] [--plot_ali] [-e EVALUE] [-id MIN_ID]
-                  [-mal MIN_ALI_LEN] [-len MIN_LEN]
+                  [-i_start ITERATION_START] [-out OUTPUT_PREFIX] [-log LOG]
+                  [-tmp TMP] [--keep_iterations] [--no_best_file]
+                  [--no_last_iter_file] [--stats] [--plot] [--plot_ali]
+                  [-e EVALUE] [-id MIN_ID] [-mal MIN_ALI_LEN] [-len MIN_LEN]
                   [--required_coverage REQUIRED_COVERAGE] [--finish_all_iter]
                   [-flen FINAL_MIN_LEN] [-fid FINAL_MIN_ID]
                   [-fmal FINAL_MIN_ALI_LEN] [-threads THREADS]
+                  [-time_max TIME_MAX]
 
 Run apytram.py on a fastq file to retrieve homologous sequences of bait
 sequences.
@@ -47,6 +48,9 @@ Input Files:
                         also the query in nucleotide format (-q option)
   -i ITERATION_MAX, --iteration_max ITERATION_MAX
                         Maximum number of iterations. (Default 5)
+  -i_start ITERATION_START, --iteration_start ITERATION_START
+                        Number of the first iteration. If different of 1, the
+                        tmp option must be used. (Default: 1)
 
 Output Files:
   -out OUTPUT_PREFIX, --output_prefix OUTPUT_PREFIX
@@ -55,8 +59,8 @@ Output Files:
   -tmp TMP              Directory to stock all intermediary files for the
                         apytram run. (default: a directory in /tmp which will
                         be removed at the end)
-  --keep_iterations     A fasta file will be created at each iteration.
-                        (default: False)
+  --keep_iterations     A fasta file containing reconstructed sequences will
+                        be created at each iteration. (default: False)
   --no_best_file        By default, a fasta file (Outprefix.best.fasta)
                         containing only the best sequence is created. If this
                         option is used, it will NOT be created.
@@ -78,7 +82,7 @@ Thresholds for EACH ITERATION:
   -id MIN_ID, --min_id MIN_ID
                         Minimum identity percentage of a sequence with a query
                         on the length of their alignment so that the sequence
-                        is kept at the end of a iteration (Default 20)
+                        is kept at the end of a iteration (Default 60)
   -mal MIN_ALI_LEN, --min_ali_len MIN_ALI_LEN
                         Minimum alignment length of a sequence on a query to
                         be kept at the end of a iteration (Default 180)
@@ -109,5 +113,6 @@ Thresholds for Final output files:
 
 Miscellaneous options:
   -threads THREADS      Number of available threads. (Default 1)
-  
+  -time_max TIME_MAX    Do not begin a new iteration if the job duration (in
+                        seconds) has exceed this threshold. (Default 7200)
 ```
