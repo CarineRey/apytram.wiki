@@ -24,7 +24,7 @@ apytram allows assembling sequences from RNA-seq data (paired-end or not) using 
 [see here](https://github.com/CarineRey/apytram/wiki/Get%20apytram)
 
 ###Simplest use
-
+The query file can contain several sequences but they must be homologous because they will be treated together in a unique run.
    ```sh
    apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name
    ```
