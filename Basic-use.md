@@ -22,6 +22,7 @@ apytram/apytram.py -d $OUT/db/examplefq \
 ```
 
 ### Simplest use
+The query file can contain several sequences but they must be homologous because they will be treated together in a unique run.
 ```sh
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name
 ```
@@ -55,6 +56,7 @@ If you want to restart a job, you can using the -i_start option only if you have
 ```
 
 ### Use of the final filter
+The reference sequence of a reconstructed sequence is the sequence from the query file which the more homologous to it (according to Exonerate 1 score, see "How does apytram work?").
 *    If you want to keep only reconstructed sequences which have a length superior to **X percent** of the reference sequence:
     ```sh
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X
