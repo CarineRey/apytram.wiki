@@ -38,9 +38,11 @@ Input Files:
                         reads. (The fastq will be first converted to a fasta
                         file. This process can require some time.
   -q QUERY, --query QUERY
-                        Fasta file (nucl) with bait sequences for the apytram
-                        run. If no query is submitted, the program will just
-                        build the database.
+                        Fasta file (nucl) with homologous bait sequences which
+                        will be treated together for the apytram run. If no
+                        query is submitted, the program will just build the
+                        database. WARNING: Sequences must not contain other
+                        characters that a t g c n (eg. - * . ).
   -pep QUERY_PEP, --query_pep QUERY_PEP
                         Fasta file containing the query in the peptide format.
                         It will be used at the first iteration as bait
