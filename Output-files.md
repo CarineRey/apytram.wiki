@@ -43,7 +43,7 @@ As a result of an apytram run, several output files are written in your working 
 
       Alignment that is used to generate the `$OUTPUT_PREFIX`**.ali.png** file.
 
-### More options for advanced users:
+### More output options for advanced users:
 
 #### Keep temporary files
 
