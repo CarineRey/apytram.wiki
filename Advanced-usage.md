@@ -1,3 +1,5 @@
+# Advanced usage
+
 apytram allows almost full customization by the user. Thus, there are many parameters that can be set and the section below is a bit long! 
 
 ### Database building
