@@ -12,23 +12,42 @@ This software is inspired from aTRAM (see References) but was implemented in Pyt
 
 ## Why use apytram?
 
-apytram allows assembling sequences from RNA-seq data (paired-end or not) using one or more reference homologous sequences, possibly coming from a different species.
+apytram allows the assembly of sequences from RNA-seq data (paired-end or single-end) using one or more reference homologous sequences. The reference sequences can come from the species of interest or from a different species.
 
 ## Quick start
 
 ###Installing apytram
 
-*   First: Satisfy dependencies
+To install apytram you need:
+*   First: to satisfy some dependencies -->
 [See here](https://github.com/CarineRey/apytram/wiki/Dependencies)
-*    Second: Download apytram
-[see here](https://github.com/CarineRey/apytram/wiki/Get%20apytram)
+*    Second: to download apytram -->
+[See here](https://github.com/CarineRey/apytram/wiki/Get%20apytram)
 
-###Simplest use
-The query file can contain several sequences but they must be homologous because they will be treated together in a unique run.
+###Simple usage
+The "power" of apytram resides in the customability of all parameters to satisfy user needs (for more information, see [Advanced usage](https://github.com/CarineRey/apytram/wiki/Advance-use)). However, for impatient users or preliminary tests, here is a command example: 
    ```sh
-   apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name
+   apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query_file_name
    ```
+
+with ```$db_type``` being ```single``` or ```paired```. 
+
+The run will look like **SAY WHAT CAN BE SHOWN ON SCREEN** and the output of this command will be **SAY HERE WHAT IT WILL BE**.
+
+*N.B.: The query file must look like this:*
+
+```
+>query_sequence1
+ATGATATATATTAGAGGAGAGACAGCAGCAGTACTATGA
+>query_sequence2
+ATGATATATATTAGAGGAGAGACAGCAGCAGTATGA
+```
+    
+*It can contain several sequences but they must be homologous because they will be treated together in a unique run. They can be for instance different transcript sequences for the same gene, incomplete coding sequences... **WHAT ELSE?***
 
 
 ## Reference
 Allen, JM, DI Huang, QC Cronk, KP Johnson. 2015. aTRAM automated target restricted assembly method a fast method for assembling loci across divergent taxa from next-generation sequencing data. BMC Bioinformatics 16:98 DOI 10.1186/s12859-015-0515-2
+[Full-text link](http://www.ncbi.nlm.nih.gov/pubmed/25887972)
+
+

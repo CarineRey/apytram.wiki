@@ -1,34 +1,40 @@
 #Installing apytram
 ## Dependencies
-### Softwares (Must be available in the $PATH environment variable)
+### Programs 
 
-*    Trinity >=v2.1 (Samtools  = v0.19, Java 1.7, bowtie)
+Note that the programs must be available in the $PATH environment variable. To add a program to the $PATH environment variable, type in your terminal:
+```
+PATH=/path/to/the/new/program/:$PATH
+```
 
-     ([Download Trinity here](https://github.com/trinityrnaseq/trinityrnaseq/releases))
+You can install these programs either by manual installation of each of them or via a package management program (e.g. aptitude, synaptic ...) when available **but you must have a look at the version.**
 
-     ([Download Samtools here](https://sourceforge.net/projects/samtools/files/samtools/0.1.19/)) 
+
+*    Trinity >= v2.1 (Samtools  = v0.1.19-1, Java 1.7, bowtie)
+
+    [Download Trinity here](https://github.com/trinityrnaseq/trinityrnaseq/releases) (note that you have to set the path to the **folder** containing the Trinity executable, and not to the executable itself; for example ```PATH=/path/to//trinityrnaseq-2.1.1/:$PATH```)
+
+    ```sudo apt-get install samtools=0.1.19-1``` or [Download Samtools here](https://sourceforge.net/projects/samtools/files/samtools/0.1.19/)
+
+    ```sudo apt-get install bowtie``` or [Download Bowtie here](http://sourceforge.net/projects/bowtie-bio/files/bowtie/)
     
-*    Mafft >=v7
+*    Mafft >= v7
 
-     ([Download Mafft here](https://http://mafft.cbrc.jp/alignment/software/))
+     ```sudo apt-get install mafft``` or [Download Mafft here](https://http://mafft.cbrc.jp/alignment/software/)
 
-*    exonerate
+*    Exonerate
 
-     ([Download exonerate here](https://github.com/nathanweeks/exonerate))
+     ```apt-get install exonerate``` or [Download Exonerate here](https://github.com/nathanweeks/exonerate)
 
-*    Blastplus
+*    BLAST+
 
-To add a software to the $PATH environment variable:
-```sh
-PATH=/path/to/the/software:$PATH
-```
+    ```sudo apt-get install ncbi-blast+``` or [Download BLAST+ here](http://www.ncbi.nlm.nih.gov/books/NBK52640/#chapter1.Downloading)
 
-You can also install these software via a package management program (e.g. aptitude, synaptic ...) but you must take care at the version.
 
-For example to install exonerate:
-```bash
-apt-get install exonerate
-```
 ### Python libraries
-*    pandas
-*    Matplolib >= 1.13
+
+To install Python modules, you can use ```pip``` command and install it by typing: ``` sudo apt-get install python-pip```. Then, install the 2 modules:
+
+*    pandas: type ```sudo pip install pandas```
+
+*    Matplotlib >= 1.13: type ```sudo pip install Matplotlib```

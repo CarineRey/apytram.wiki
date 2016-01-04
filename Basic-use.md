@@ -1,10 +1,11 @@
-# Basic use
+# Example use of apytram
 
-### Using the included example (Nucleotide query)
-This example is included in the apytram directory. It should run in about a dozen seconds.
-Code must be executed in the parent directory of apytram. Before running this example, check that all dependencies are checked.
+### Using the included example
+This example is included in the apytram directory using a nucleotide query **CAN WE USE SOMETHING ELSE?**. It should run in about a dozen seconds.
+Code must be executed in the parent directory of apytram. Before running this example, [check that all dependencies are satisfied](https://github.com/CarineRey/apytram/wiki/Dependencies).
 
 ```bash
+cd /path/to/apytram/directory/
 export OUT="exec_example"
 apytram/apytram.py -d $OUT/db/examplefq \
              -dt paired \
@@ -18,7 +19,7 @@ apytram/apytram.py -d $OUT/db/examplefq \
 
 ### How to get help?
 ```sh
-/apytram_path/apytram.py -h
+/path/to/apytram/apytram.py -h
 ```
 
 ### Simplest use
