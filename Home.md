@@ -57,7 +57,7 @@ ATGATATATATTAGAGGAGAGACAGCAGCAGTACTATGA
 ATGATATATATTAGAGGAGAGACAGCAGCAGTATGA
 ```
     
-*It can contain several sequences but they must be homologous because they will be treated together in a unique run. They can be for instance different transcript sequences for the same gene, incomplete coding sequences... **IS IT TRUE AND/OR WHAT ELSE?** *
+*It can contain several sequences but they must be homologous because they will be treated together in a unique run. They can be for instance different transcript sequences for the same gene, incomplete coding sequences...* **IS IT TRUE AND/OR WHAT ELSE?**
 
 
 ## Reference
