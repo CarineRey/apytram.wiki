@@ -35,7 +35,9 @@ with ```$db_type``` being ```single``` or ```paired```.
 The run will look like:
 ```
 user@bla:$ apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query_file_name
-[Running in process... Warning messages may print, but they are no error. If real errors appear, the process will stop]
+[Running in process...]
+[Warning messages may print, but they are no error. If real errors appear, the process will stop]
+[...]
 user@bla:$ 
 ```
 
