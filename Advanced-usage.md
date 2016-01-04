@@ -93,25 +93,25 @@ In case you would only like to build a BLAST database out of your data, you can 
 ```
 
 ### Use of the final filter
-The reference sequence of a reconstructed sequence is the sequence from the query file which the more homologous to it (according to Exonerate 1 score, see "How does apytram work?").
-*    If you want to keep only reconstructed sequences which have a length superior to **X percent** of the reference sequence:
-    ```sh
+The reference sequence of a reconstructed sequence is the sequence from the query file that is the more homologous to it (according to Exonerate score, see "How does apytram work?"). **THIS IS NOT CLEAR FOR ME**
+*    If you want to keep only reconstructed sequences that have a length superior to **X percent** of the reference sequence:
+    ```
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X
     ```
     
-*    If you want to keep only reconstructed sequences which have a identity percentage superior to **Y** with the reference sequence on the length of their alignment:
-    ```sh
+*    If you want to keep only reconstructed sequences that have an identity percentage superior to **Y percent** with the reference sequence on the whole alignment length:
+    ```
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -fid Y
     ```
     
-*    If you want to keep only reconstructed sequences which align on the reference on a length superior to **Z percent** of the reference sequence:
-    ```sh
+*    If you want to keep only reconstructed sequences that align on the reference on a length superior to **Z percent** of the reference sequence length:
+    ```
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -fmal Z
     
     ```
     
-*   If you want to combine all these things:
-    ```sh
+*   If you want to combine all these options, it's possible:
+    ```
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X -fid Y -fmal Z
     
     ```
