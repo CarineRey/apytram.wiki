@@ -3,7 +3,7 @@
 
 ## Contact
 
-carine.rey@ens-lyon.fr
+Any question or suggestion on the program can be addressed to: carine.rey@ens-lyon.fr
 
 ## Preamble
 
@@ -26,13 +26,27 @@ To install apytram you need:
 
 ###Simple usage
 The "power" of apytram resides in the customability of all parameters to satisfy user needs (for more information, see [Advanced usage](https://github.com/CarineRey/apytram/wiki/Advance-use)). However, for impatient users or preliminary tests, here is a command example: 
-   ```sh
-   apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query_file_name
-   ```
+```
+apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query_file_name
+```
 
 with ```$db_type``` being ```single``` or ```paired```. 
 
-The run will look like **SAY WHAT CAN BE SHOWN ON SCREEN** and the output of this command will be **SAY HERE WHAT IT WILL BE**.
+The run will look like:
+```
+user@bla:$ apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query_file_name
+[Running in process... Warning messages may print, but they are no error. If real errors appear, the process will stop]
+user@bla:$ 
+```
+
+and the output of this command will be 3 files (More options on the output files are specified in the [Output files section](here is the link)):
+
+- A fasta file containing all the assembled sequences
+
+- A fasta file containing the best assembled sequences
+
+- A log file containing run information
+
 
 *N.B.: The query file must look like this:*
 
@@ -43,11 +57,11 @@ ATGATATATATTAGAGGAGAGACAGCAGCAGTACTATGA
 ATGATATATATTAGAGGAGAGACAGCAGCAGTATGA
 ```
     
-*It can contain several sequences but they must be homologous because they will be treated together in a unique run. They can be for instance different transcript sequences for the same gene, incomplete coding sequences... **WHAT ELSE?***
+*It can contain several sequences but they must be homologous because they will be treated together in a unique run. They can be for instance different transcript sequences for the same gene, incomplete coding sequences... **IS IT TRUE AND/OR WHAT ELSE?** *
 
 
 ## Reference
-Allen, JM, DI Huang, QC Cronk, KP Johnson. 2015. aTRAM automated target restricted assembly method a fast method for assembling loci across divergent taxa from next-generation sequencing data. BMC Bioinformatics 16:98 DOI 10.1186/s12859-015-0515-2
+Allen, JM, DI Huang, QC Cronk, KP Johnson. aTRAM automated target restricted assembly method a fast method for assembling loci across divergent taxa from next-generation sequencing data. (2015) *BMC Bioinformatics*
 [Full-text link](http://www.ncbi.nlm.nih.gov/pubmed/25887972)
 
 

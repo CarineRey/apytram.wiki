@@ -6,10 +6,10 @@
 apytram allows the assembly of sequences from RNA-seq data (paired-end or single-end) using one or more reference homologous sequences. The reference sequences can come from the species of interest or from a different species.
 
 For this, the program will need:
-- a database: usually your RNA-Seq reads, formatted as a BLAST database (see [[Database building|Database building]])
+- a database: usually your RNA-Seq reads, formatted as a BLAST database (see [Database building section](https://github.com/CarineRey/apytram/wiki/How-does-apytram-work%3F#database-building))
 - a query file in fasta format, with the homologous sequence(s) of your gene(s) of interest
 
-A basic run consists in (see [[Iterative process|Iterative process]] section for more detail):
+A basic run consists in (see [Iterative process section](https://github.com/CarineRey/apytram/wiki/How-does-apytram-work%3F#iterative-process) for more detail):
 
 1. aligning the query sequence(s) on the database
 
@@ -21,7 +21,7 @@ A basic run consists in (see [[Iterative process|Iterative process]] section for
 
 5. comparing contigs from iteration 1 and iteration 2
 
-6. deciding if the assembly is better and if it's worth starting a new iteration (see [[Criteria to stop the iterative process|Criteria to stop the iterative process]])
+6. deciding if the assembly is better and if it's worth starting a new iteration (see the [Criteria to stop the iterative process section](https://github.com/CarineRey/apytram/wiki/How-does-apytram-work%3F#criteria-to-stop-the-iterative-process))
 
 
 ### Database building
@@ -36,11 +36,11 @@ As the database building step is time consuming, if a BLAST database is already 
 
 ### Iterative process
 
-Sequences in the query file (```-q``` option) will serve as the first bait sequences. The possibility to use a multi-reference query file is still in testing.  **WHAT DO YOU MEAN BY MULTI-REFERENCE?**
+Sequences in the query file (```-q``` option) will serve as the first reference sequences. *The possibility to use a multi-reference query file is still in testing.*
 
 #### A classical iteration (see Figure XX)
 
-1. Reads recruting (Blast):
+1. Reads recruting (BLAST):
 
      Bait sequences are used to recrute homologous reads by BLAST. The ```-e``` option allows fixing the evalue threshold (default: 0.001).
      If the data is paired-end, all paired reads are added to the read list.
