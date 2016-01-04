@@ -1,3 +1,8 @@
+### How to get help?
+```
+/path/to/apytram/apytram.py -h
+```
+
 The help message provides information on all the possible options.
 
 ```
