@@ -63,7 +63,7 @@ The last criteria which can stop the iterative process is a time limit given by 
 If this time limit is reached, no new iteration will begin even with the ```--finish_all_iteration``` option. *Please note that this means that a job can thus spend more than the ```-time_max``` limit if the database building and the last iteration last more than ```-time_max``` setting.*
 
 ### Run information
-The name of the log file containing information on the run details can be changed using the ```-log``` option. 
+The name of the log file containing run information can be changed using the ```-log``` option. 
 ```
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -log LOG
 ```
