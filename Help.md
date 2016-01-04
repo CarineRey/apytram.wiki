@@ -1,5 +1,5 @@
-# Advanced use
-For the moment, it is the help message.
+# Help
+The help message provides information on all the possible options.
 
 ```
 usage: apytram.py [-h] [--version] -d DATABASE -dt {single,paired} [-fa FASTA]
