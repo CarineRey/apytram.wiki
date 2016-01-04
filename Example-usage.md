@@ -1,4 +1,4 @@
-# Example use of apytram
+# Example usage of apytram
 
 ### Using the included example
 This example is included in the apytram directory using a nucleotide query **CAN WE USE SOMETHING ELSE?**. It should run in about a dozen seconds.
