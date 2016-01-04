@@ -1,3 +1,5 @@
+apytram allows almost full customization by the user. Thus, there are many parameters that can be set and the section below is a bit long! 
+
 ### Database building
 The RNA-seq data (a fastq or fasta file), given by the ```-fq``` or ```-fa``` option, is formatted into a BLAST database, whose name is given by the ```-d``` option.
 
