@@ -17,10 +17,6 @@ apytram/apytram.py -d $OUT/db/examplefq \
              --plot_ali 
 ```
 
-### How to get help?
-```
-/path/to/apytram/apytram.py -h
-```
 
 ### Simplest use
 The query file can contain several sequences but they must be homologous because they will be treated together in a unique run.
