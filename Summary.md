@@ -1,3 +1,4 @@
+# Summary
 
 apytram allows the assembly of sequences from RNA-seq data (paired-end or single-end) using one or more reference homologous sequences. The reference sequences can come from the species of interest or from a different species.
 
