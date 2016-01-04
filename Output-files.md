@@ -1,3 +1,4 @@
+# Output files
 
 ## Run information
 The name of the log file containing run information can be changed using the ```-log``` option. 
@@ -6,7 +7,7 @@ The name of the log file containing run information can be changed using the ```
 ```
 
 
-## Output files
+## Output files *per se*
 
 As a result of an apytram run, several output files are written in your working directory. You can specify their name using the ```-out``` option. For instance:
 
