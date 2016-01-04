@@ -24,7 +24,7 @@ You can install these programs either by manual installation of each of them or 
 
 *    Exonerate
 
-     ```apt-get install exonerate``` or [Download Exonerate here](https://github.com/nathanweeks/exonerate)
+     ```sudo apt-get install exonerate``` or [Download Exonerate here](https://github.com/nathanweeks/exonerate)
 
 *    BLAST+
 
