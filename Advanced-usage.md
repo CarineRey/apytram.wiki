@@ -86,7 +86,9 @@ If you want to restart a job **IN CASE OR FAIL OR WHATEVER**, you can use the ``
 ```
 
 ### Database building only
-```sh
+In case you would only like to build a BLAST database out of your data, you can simply do this within apytram, omitting the ```-q``` option.
+
+```
 ./apytram.py -d $db_name -t $db_type -fq $fastq_name
 ```
 
