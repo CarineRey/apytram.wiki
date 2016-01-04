@@ -56,7 +56,7 @@ The following criteria are implemented as default settings :
 *    Reconstructed sequences at the end of an iteration are *almost* the same as after the previous iteration. *Almost* means each sequence of an iteration has a corresponding sequence in the previous iteration with at least 99% identity and 98% of its length **DEFAULT? CAN IT BE CHANGED? "EACH" SEQUENCE? Not only the best one?**.
 *    The number of reconstructed sequences has not changed AND the total length, score and LargeCoverage of all reconstructed sequences have not been improved. *The use of the Largecoverage value in this step allows to keep iterating if the UTR in 5' and 3' are getting longer, even if the coding sequence does not.*
 
-If the ```--required_coverage``` option is used, the iterating process will stop if the *Strictcoverage* is superior to the Required_coverage.
+If the ```--required_coverage``` option is used, the iterating process will stop if the *Strictcoverage* is superior to the *Requiredcoverage*.
 
 **N.B.: None of these criteria is applied if the ```--finish_all_iter``` option is used.**
 
