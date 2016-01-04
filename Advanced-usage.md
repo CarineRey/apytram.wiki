@@ -58,10 +58,10 @@ The following criteria are implemented as default settings :
 
 If the ```--required_coverage``` option is used, the iterating process will stop if the *Strictcoverage* is superior to the Required_coverage.
 
-**N.B.: None of these criteria is applied if the ```--finish_all_iteration``` option is used.**
+**N.B.: None of these criteria is applied if the ```--finish_all_iter``` option is used.**
 
 The last criteria which can stop the iterative process is a time limit given by the ```-time_max``` option (by default 7200 seconds, but this can be changed).
-If this time limit is reached, no new iteration will begin even with the ```--finish_all_iteration``` option. *Please note that this means that a job can thus spend more than the ```-time_max``` limit if the database building and the last iteration last more than ```-time_max``` setting.*
+If this time limit is reached, no new iteration will begin even with the ```--finish_all_iter``` option. *Please note that this means that a job can thus spend more than the ```-time_max``` limit if the database building and the last iteration last more than ```-time_max``` setting.*
 
 ### Change the number of threads
 This can be set with the ```-threads $nb_threads``` option.
