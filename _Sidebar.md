@@ -4,7 +4,7 @@
     * [Get apytram](Get apytram)
 * [How does apytram work?](How-does-apytram-work%3F)
     * [Summary](Summary)
-    * [Basic usage](Basic usage)
+    * [Example usage](Example usage)
     * [Advanced usage](Advanced usage)
     * [Output files](Output files)
 * [Help](Help)
