@@ -60,7 +60,7 @@ Input Files:
 
 Output Files:
   -out OUTPUT_PREFIX, --output_prefix OUTPUT_PREFIX
-                        Output prefix (Default ./apytram **MAYBE PUT /path/to/apytram/ INSTEAD?**)
+                        Output prefix (Default ./apytram)
   -log LOG              a log file to report avancement (default: apytram.log)
   -tmp TMP              Directory to stock all intermediary files for the
                         apytram run. (default: a directory in /tmp which will
