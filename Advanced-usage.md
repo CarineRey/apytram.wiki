@@ -62,9 +62,6 @@ If the ```--required_coverage``` option is used, the iterating process will stop
 The last criteria which can stop the iterative process is a time limit given by the ```-time_max``` option (by default 7200 seconds, but this can be changed).
 If this time limit is reached, no new iteration will begin even with the ```--finish_all_iteration``` option. *Please note that this means that a job can thus spend more than the ```-time_max``` limit if the database building and the last iteration last more than ```-time_max``` setting.*
 
-### Final Filter
-
-A final filter (```-fmal```, ```-fid``` and ```-flen``` options) can be applied on the reconstructed sequences to be more stringent than the threshold used during the iterative process. See the [Basic usage](https://github.com/CarineRey/apytram/wiki/Basic-use) page for more information.
 
 ### Change the number of threads
 This can be set with the ```-threads $nb_threads``` option.
@@ -92,8 +89,11 @@ In case you would only like to build a BLAST database out of your data, you can 
 ./apytram.py -d $db_name -t $db_type -fq $fastq_name
 ```
 
-### Use of the final filter
-The reference sequence of a reconstructed sequence is the sequence from the query file that is the more homologous to it (according to Exonerate score, see "How does apytram work?"). **THIS IS NOT CLEAR FOR ME**
+### Final filter
+
+A final filter (using the ```-fmal```, ```-fid``` and ```-flen``` options) can be applied on the reconstructed sequences to be more stringent than the threshold used during the iterative process.
+
+The reference sequence of a reconstructed sequence is the sequence from the query file that is the more homologous to it (according to Exonerate score, see "How does apytram work?"). **THIS IS NOT CLEAR FOR ME; WHAT HAPPENS WHEN YOU HAVE SEVERAL REFERENCES?**
 *    If you want to keep only reconstructed sequences that have a length superior to **X percent** of the reference sequence:
     ```
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X
