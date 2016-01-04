@@ -10,7 +10,7 @@ As the database building step is time consuming, if a BLAST database is already 
 
 ### Iterative process
 
-Sequences in the query file (```-q``` option) will serve as the first reference sequences. *The possibility to use a multi-reference query file is still in testing.*
+Sequences in the query file (```-q``` option) will serve as the first reference sequences. *The possibility to use a multi-reference query file is still being tested.*
 
 #### A classical iteration (see Figure XX)
 
