@@ -67,9 +67,7 @@ If this time limit is reached, no new iteration will begin even with the ```--fi
 A final filter (```-fmal```, ```-fid``` and ```-flen``` options) can be applied on the reconstructed sequences to be more stringent than the threshold used during the iterative process. See the [Basic usage](https://github.com/CarineRey/apytram/wiki/Basic-use) page for more information.
 
 ### Change the number of threads
-```sh
-./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -threads $nb_threads
-```
+This can be set with the ```-threads $nb_threads``` option. **MAYBE SAY STHG ABOUT THE DEFAULT NUMBER OR THE MIN, MAX NUMBER, ETC.**
 
 ### Access to temporary files
 If you use the -tmp option, temporary files will not be deleted at the end of the job.
