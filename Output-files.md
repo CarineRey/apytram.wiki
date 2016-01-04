@@ -42,3 +42,15 @@ As a result of an apytram run, several output files are written in your working 
 *    `$OUTPUT_PREFIX`**.ali.fasta**:
 
       Alignment that is used to generate the `$OUTPUT_PREFIX`**.ali.png** file.
+
+### More options for advanced users:
+
+#### Keep temporary files
+
+As apytram runs, it generates temporary files at each iteration that are finally removed, so that the user only have the final result. If ever you would be interested in looking into more detail at what happens at each iteration, you might want to keep these files using the ```-tmp /path/to/my/temporary/files/``` option. 
+
+
+#### Fasta file with all intermediate results
+
+With the ```--keep_iterations``` option, a fasta file containing the reconstructed sequences after each iteration will be created.
+
