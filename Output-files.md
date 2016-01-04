@@ -1,10 +1,19 @@
+
+## Run information
+The name of the log file containing run information can be changed using the ```-log``` option. 
+```
+./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -log LOG
+```
+
+
+## Output files
+
 As a result of an apytram run, several output files are written in your working directory. You can specify their name using the ```-out``` option. For instance:
 
 ```
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -out OUTPUT_PREFIX
 ```
 
-##Output files
 
 *    `$OUTPUT_PREFIX`**.fasta**: 
 
