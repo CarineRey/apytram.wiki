@@ -1,4 +1,11 @@
-Finally, several output files are written in your working directory:
+As a result of an apytram run, several output files are written in your working directory. You can specify their name using the ```-out``` option. For instance:
+
+```
+./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -out OUTPUT_PREFIX
+```
+
+##Output files
+
 *    `$OUTPUT_PREFIX`**.fasta**: 
 
      A fasta file containing all reconstructed sequences of the last iteration that pass the final filter.
