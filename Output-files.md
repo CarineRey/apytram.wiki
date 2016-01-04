@@ -14,6 +14,7 @@ As a result of an apytram run, several output files are written in your working 
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -out OUTPUT_PREFIX
 ```
 
+#### Default output files
 
 *    `$OUTPUT_PREFIX`**.fasta**: 
 
@@ -24,6 +25,7 @@ As a result of an apytram run, several output files are written in your working 
 
      A fasta file containing the reconstructed sequences of the last iteration with the best scores **WHAT DOES IT MEAN?**, and that pass the final filter.
 
+#### Other output files that might be of interest
 
 *    `$OUTPUT_PREFIX`**.stats.pdf**:
     
