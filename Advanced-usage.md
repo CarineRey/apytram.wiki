@@ -18,10 +18,9 @@ Sequences in the query file (```-q``` option) will serve as the first reference 
 
 1. Reads recruting (BLAST):
 
-     Bait sequences are used to recrute homologous reads by BLAST. The ```-e``` option allows fixing the evalue threshold (default: 0.001).
+     Bait sequences are used to recruit homologous reads by BLAST. The ```-e``` option allows fixing the evalue threshold (default: 0.001).
      If the data is paired-end, all paired reads are added to the read list.
-     
-     *Sequences **AND NAMES?** of all these reads are put in a temporary file which is accessible if the ```-tmp``` option is used.*
+     *Sequences of all these reads are put in a temporary file which is accessible if the ```-tmp``` option is used.*
      
      
 2. Reads assembly (Trinity):
