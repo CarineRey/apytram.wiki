@@ -1,4 +1,3 @@
-# Help
 The help message provides information on all the possible options.
 
 ```
