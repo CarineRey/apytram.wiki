@@ -7,5 +7,5 @@
     * [Basic usage](Basic-use)
     * [Advanced usage](Advanced usage)
     * [Output files](Output files)
-* [Help](Advance-use)
+* [Advance use](Advance-use)
 * [apytram FAQ] (apytram-FAQ)
