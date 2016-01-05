@@ -1,7 +1,7 @@
 #Installing apytram
 
-## First: Satisfy dependencies
+## First: satisfy dependencies
 [See here](https://github.com/CarineRey/apytram/wiki/Dependencies)
-## Second: Download apytram
+## Second: download apytram
 [see here](https://github.com/CarineRey/apytram/wiki/Get%20apytram)
 
