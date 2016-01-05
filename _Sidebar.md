@@ -1,5 +1,5 @@
 * [apytram Wiki Home](Home)
-* [Installing apytram](Installing apytram)
+* [https://github.com/CarineRey/apytram/wiki/Installation-for-Linux-users](https://github.com/CarineRey/apytram/wiki/Installation-for-Linux-users)
     * [Dependencies](Dependencies)
     * [Get apytram](Get apytram)
 * [How does apytram work?](How-does-apytram-work%3F)
