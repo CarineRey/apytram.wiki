@@ -66,7 +66,7 @@ Run information is in the ```apytram.log``` file. This file contains details on 
 
 *    `apytram`**.ali.png**:
 
-      A figure representing the alignment of all reconstructed sequences with the query (only contigs that pass the final filter are shown). *In the example shown here, there is only one contig*. White represents a gap, blue a base of the reference, green an identical base of the reference in a reconstructed sequence, red a different base compared with the reference and yellow a base corresponding to a gap in the reference.
+      Available if the ```--plot_ali``` option is set. This produces a figure representing the alignment of all reconstructed sequences with the query (only contigs that pass the final filter are shown). *In the example shown here, there is only one contig*. White represents a gap, blue a base of the reference, green an identical base of the reference in a reconstructed sequence, red a different base compared with the reference and yellow a base corresponding to a gap in the reference.
 
 *    `apytram`**.ali.fasta**:
 
