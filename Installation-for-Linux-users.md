@@ -1,4 +1,4 @@
-#Installing apytram
+#Installing apytram on Linux
 
 ## First: satisfy dependencies
 [See here](https://github.com/CarineRey/apytram/wiki/Dependencies)
