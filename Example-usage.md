@@ -43,7 +43,7 @@ Run information is in the ```apytram.log``` file. This file contains details on 
 ### Output files *per se*
 #### Output files that you will always have
 
-*    apytram**.fasta**: 
+*    `apytram`**.fasta**: 
 
      A fasta file containing **_all_** reconstructed sequences of the last iteration that pass the final filter.
 
