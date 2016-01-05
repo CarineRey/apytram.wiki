@@ -22,7 +22,8 @@ apytram/apytram.py -d $OUT/db/examplefq \
 
 In this example, apytram creates a new folder in your working directory named ```exec_example```. This folder contains several files, as specified by the command above.
 
-```
+```html
+<pre>
 user@bla:~/path/to/apytram/exec_example/ ls -1
 apytram.ali.fasta
 apytram.ali.png
@@ -31,7 +32,8 @@ apytram.fasta
 apytram.log
 apytram.stats.csv
 apytram.stats.pdf
-`**db**`
+<b>db/</b>
+</pre>
 ```
 
 Here's an idea: why don't we take `SuperiorProject` and turn it into `**Reasonable**Project`.
