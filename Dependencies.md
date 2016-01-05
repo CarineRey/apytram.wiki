@@ -1,4 +1,3 @@
-#Installing apytram
 ## Dependencies
 ### Programs 
 
