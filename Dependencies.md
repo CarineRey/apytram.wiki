@@ -15,7 +15,7 @@ You can install these programs either by manual installation of each of them or 
 
       -  ```sudo apt-get install samtools=0.1.19-1``` or [Download Samtools here](https://sourceforge.net/projects/samtools/files/samtools/0.1.19/)
 
-       - ```sudo apt-get install bowtie``` or [Download Bowtie here](http://sourceforge.net/projects/bowtie-bio/files/bowtie/)
+      -  ```sudo apt-get install bowtie``` or [Download Bowtie here](http://sourceforge.net/projects/bowtie-bio/files/bowtie/)
     
 *    Mafft >= v7
 
