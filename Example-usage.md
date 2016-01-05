@@ -48,26 +48,26 @@ Run information is in the ```apytram.log``` file. This file contains details on 
      A fasta file containing **_all_** reconstructed sequences of the last iteration that pass the final filter.
 
 
-*    apytram**.best.fasta**:
+*    `apytram`**.best.fasta**:
 
      A fasta file containing the reconstructed sequences of the last iteration **_that have the best score_** **BASED ON WHAT?**, and that pass the final filter.
 
 #### Optional output files
 
-*    apytram**.stats.pdf**:
+*    `apytram`**.stats.pdf**:
     
     Available if the ```--plot``` option is set. This produces a *.pdf* file containing 2 figures containing global information at each iteration, such as the evolution of the number of contigs after each iteration, iteration time, best and average identity with the reference, time taken by each program in apytram (such as Trinity, ...), etc. There are many figures that can be useful if you want to "know what happens" at each iteration.
 
 
-*    apytram**.stats.csv**:
+*    `apytram`**.stats.csv**:
       
     Available with the ```--plot``` or ```--stats``` options. This produces a *.csv* file containing the raw data used to draw the figures present in the *.stats.pdf* file
 
 
-*    apytram**.ali.png**:
+*    `apytram`**.ali.png**:
 
       A figure representing the alignment of all reconstructed sequences with the query (only contigs that pass the final filter are shown). *In the example shown here, there is only one contig*. White represents a gap, blue a base of the reference, green an identical base of the reference in a reconstructed sequence, red a different base compared with the reference and yellow a base corresponding to a gap in the reference.
 
-*    apytram**.ali.fasta**:
+*    `apytram`**.ali.fasta**:
 
       Alignment that is used to generate the apytram**.ali.png** file.
