@@ -2,6 +2,7 @@
 * [Installation for Linux users](https://github.com/CarineRey/apytram/wiki/Installation-for-Linux-users)
     * [Dependencies](Dependencies)
     * [Get apytram](Get apytram)
+* [Installation for Mac users](https://github.com/CarineRey/apytram/wiki/Installation-for-Mac-users)
 * [How does apytram work?](How-does-apytram-work%3F)
     * [Summary](Summary)
     * [Example usage](Example usage)
