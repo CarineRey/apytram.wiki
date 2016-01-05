@@ -4,5 +4,5 @@ Installing apytram on Linux has to be done in two steps. As apytram uses differe
 ### First: satisfy dependencies
 See [Dependencies](https://github.com/CarineRey/apytram/wiki/Dependencies) page.
 ### Second: download apytram
-[See here](https://github.com/CarineRey/apytram/wiki/Get%20apytram)
+See [Get apytram](https://github.com/CarineRey/apytram/wiki/Get%20apytram) page.
 
