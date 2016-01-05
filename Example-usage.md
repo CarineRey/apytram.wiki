@@ -22,7 +22,7 @@ apytram/apytram.py -d $OUT/db/examplefq \
 
 In this example, apytram creates a new folder in your working directory named ```exec_example```. This folder contains several files, as specified by the command above.
 
-```
+```javascript
 user@bla:~/path/to/apytram/exec_example/ ls -1
 apytram.ali.fasta
 apytram.ali.png
