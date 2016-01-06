@@ -1,7 +1,7 @@
 # Example usage of apytram
 
 ## Using the included example
-This example is included in the apytram directory using a nucleotide query **CAN WE USE SOMETHING ELSE?**. It should run in about a dozen seconds.
+This example is included in the apytram directory using a nucleotide query. It should run in about a dozen seconds.
 Code must be executed in the **parent directory** of apytram. Before running this example, [check that all dependencies are verified](https://github.com/CarineRey/apytram/wiki/Dependencies) by executing the test_configuration.py script.
 
 ```
