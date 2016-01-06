@@ -2,11 +2,12 @@
 
 ## Using the included example
 This example is included in the apytram directory using a nucleotide query **CAN WE USE SOMETHING ELSE?**. It should run in about a dozen seconds.
-Code must be executed in the **parent directory** of apytram. Before running this example, [check that all dependencies are verified](https://github.com/CarineRey/apytram/wiki/Dependencies).
+Code must be executed in the **parent directory** of apytram. Before running this example, [check that all dependencies are verified](https://github.com/CarineRey/apytram/wiki/Dependencies) by executing the test_configuration.py script.
 
 ```
 cd /path/to/apytram/parent/directory/
 export OUT="exec_example"
+apytram/test_configuration.py
 apytram/apytram.py -d $OUT/db/examplefq \
              -dt paired \
              -fq apytram/example/example_db.fastq \
@@ -50,7 +51,7 @@ Run information is in the ```apytram.log``` file. This file contains details on 
 
 *    `apytram`**.best.fasta**:
 
-     A fasta file containing the reconstructed sequences of the last iteration **_that have the best score_** **BASED ON WHAT?**, and that pass the final filter.
+     A fasta file containing the reconstructed sequences of the last iteration that have the best homology score according to exonerate, and that pass the final filter.
 
 #### Optional output files
 
