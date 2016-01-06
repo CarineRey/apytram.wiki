@@ -16,7 +16,7 @@ Note that the programs must be available in the $PATH environment variable. To a
 PATH=/path/to/the/new/program/:$PATH
 ```
 
-You can install these programs either by manual installation of each of them or via a package management program (e.g. aptitude, synaptic ...) when available **but you must verify the version.**
+You can install these programs either by manual installation of each of them in following links or via a package management program when available **but you must verify the version.** Here, command lines are made for Debian/Ubuntu users which use the apt-get package management program but other programs can be used according your OS as synaptic, yum, macports ...
 
 
 *    Trinity >= **v2** (*with its dependencies:* **Samtools = v0.1.19-1**, **Java 1.7** *and Bowtie*)
