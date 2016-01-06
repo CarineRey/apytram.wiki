@@ -1,1 +1,0 @@
-#Installing apytram on Mac
