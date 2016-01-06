@@ -1,4 +1,14 @@
 ## Dependencies
+
+### Check that all dependencies are satisfied
+
+You can easily check if all dependencies are satisfied or which have to be installed by executing the **test_configuration.py** script which is located in the apytram directory.
+
+In the apytram directory type:
+
+``` ./test_configuration.py ```
+ 
+ 
 ### Programs 
 
 Note that the programs must be available in the $PATH environment variable. To add a program to the $PATH environment variable, type in your terminal:
