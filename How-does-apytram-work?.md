@@ -30,7 +30,7 @@ The RNA-seq data (a fastq or fasta file), given by the ```-fq``` or ```-fa``` op
 The data type, paired or single end, must be given by the ```-dt``` option. If data is paired-end, all reads (1 and 2) must be concatenated in a single file. *WARNING: Paired read names must end with 1 or 2.*
 Reads contained in this file will all be used, so the file must have already been cleaned up.
 
-*Note that if your data is in fastq format, it will be converted into a fasta file. This conversion can take a lot of time (between XX and YY hours on a laptop).*
+Note that if your data is in fastq format, it will be converted into a fasta file. This conversion can take some minutes.
 
 As the database building step is time consuming, if a BLAST database is already present, the database building will be skipped.
 
