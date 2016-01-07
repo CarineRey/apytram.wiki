@@ -45,7 +45,7 @@ Sequences in the query file (```-q``` option) will serve as the first reference 
      Bait sequences are used to recrute homologous reads by BLAST. The ```-e``` option allows fixing the evalue threshold (default: 0.001).
      If the data is paired-end, all paired reads are added to the read list.
      
-     *Sequences **AND NAMES?** of all these reads are put in a temporary file which is accessible if the ```-tmp``` option is used.*
+     *Names (.txt format) and sequences (.fasta format) of all these reads are accessible in temporary files if the ```-tmp``` option is used.* 
      
      
 2. Reads assembly (Trinity):
