@@ -22,6 +22,8 @@ And you're done! :sunglasses:
 ### By downloading
 apytram is also available on GitHub [https://github.com/CarineRey/apytram](https://github.com/CarineRey/apytram). Click on the "Download ZIP" button once on that page.
 
+Then, extract the file where you want.
+
 ## Check that all dependencies are satisfied
 
 You can easily check if all dependencies are satisfied or which have to be installed by executing the **test_configuration.py** script which is located in the apytram directory.
