@@ -11,11 +11,14 @@
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    width="602.36224"
-   height="612.24408"
+   height="660.32733"
    id="svg3427"
    version="1.1"
    inkscape:version="0.48.4 r9939"
-   sodipodi:docname="Global_view_apytram.svg">
+   sodipodi:docname="Global_view_apytram.svg"
+   inkscape:export-filename="/home/crey02/Documents/Projets/Convergences/Pipeline/apytram/apytram_git/Documentation/Global_view_apytram.png"
+   inkscape:export-xdpi="100"
+   inkscape:export-ydpi="100">
   <defs
      id="defs3429">
     <linearGradient
@@ -41,18 +44,6 @@
          style="stop-color:#f4a231;stop-opacity:0;"
          offset="1"
          id="stop5589" />
-    </linearGradient>
-    <linearGradient
-       inkscape:collect="always"
-       id="linearGradient5543">
-      <stop
-         style="stop-color:#318af4;stop-opacity:1;"
-         offset="0"
-         id="stop5545" />
-      <stop
-         style="stop-color:#318af4;stop-opacity:0;"
-         offset="1"
-         id="stop5547" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
@@ -271,83 +262,6 @@
        r="28.991379" />
     <radialGradient
        inkscape:collect="always"
-       xlink:href="#linearGradient5543"
-       id="radialGradient5553"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(3.7566752,0,0,0.09818753,410.9261,59.141013)"
-       cx="-144.30467"
-       cy="1.5424633"
-       fx="-144.30467"
-       fy="1.5424633"
-       r="71.429199" />
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient5543"
-       id="radialGradient5557"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(5.811628,0,0,0.09818753,676.88302,121.01286)"
-       cx="-144.30467"
-       cy="1.5424633"
-       fx="-144.30467"
-       fy="1.5424633"
-       r="71.429199" />
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient5543"
-       id="radialGradient5561"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(6.3752722,0,0,0.09818753,752.79489,172.98521)"
-       cx="-144.30467"
-       cy="1.5424633"
-       fx="-144.30467"
-       fy="1.5424633"
-       r="71.429199" />
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient5543"
-       id="radialGradient5565"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(2.6397814,0,0,0.09818753,491.92074,217.01286)"
-       cx="-144.30467"
-       cy="1.5424633"
-       fx="-144.30467"
-       fy="1.5424633"
-       r="71.429199" />
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient5543"
-       id="radialGradient5569"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(3.5355562,-2.3740519e-8,0,0.28771855,382.7606,224.19286)"
-       cx="-144.30467"
-       cy="1.5424633"
-       fx="-144.30467"
-       fy="1.5424633"
-       r="71.429199" />
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient5543"
-       id="radialGradient5573"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(5.0366172,0,0,0.09818753,577.77327,268.44463)"
-       cx="-144.30467"
-       cy="1.5424633"
-       fx="-144.30467"
-       fy="1.5424633"
-       r="71.429199" />
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient5543"
-       id="radialGradient5583"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(2.5002184,0,0,0.43907387,440.74033,278.52543)"
-       cx="-144.30467"
-       cy="1.5424633"
-       fx="-144.30467"
-       fy="1.5424633"
-       r="71.429199" />
-    <radialGradient
-       inkscape:collect="always"
        xlink:href="#linearGradient5585"
        id="radialGradient5591"
        cx="99.109535"
@@ -355,7 +269,7 @@
        fx="99.109535"
        fy="76.983589"
        r="16.929195"
-       gradientTransform="matrix(15.082536,0,0,0.41428173,-1559.8868,-59.555753)"
+       gradientTransform="matrix(18.463127,0,0,0.41428173,-1899.1782,-59.555753)"
        gradientUnits="userSpaceOnUse" />
     <radialGradient
        inkscape:collect="always"
@@ -533,6 +447,28 @@
        fx="99.109535"
        fy="76.983589"
        r="16.929195" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5495"
+       id="radialGradient5683"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.8230277,0,0,0.24191524,373.75233,-73.123687)"
+       cx="-115.25841"
+       cy="37.366264"
+       fx="-115.25841"
+       fy="37.366264"
+       r="28.991379" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5615"
+       id="radialGradient5685"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(3.3203136,0,0,0.09818753,523.54122,-63.662811)"
+       cx="-144.30467"
+       cy="1.5424633"
+       fx="-144.30467"
+       fy="1.5424633"
+       r="71.429199" />
   </defs>
   <sodipodi:namedview
      id="base"
@@ -542,8 +478,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.70710678"
-     inkscape:cx="246.95231"
-     inkscape:cy="123.4333"
+     inkscape:cx="30.880489"
+     inkscape:cy="563.4838"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -566,7 +502,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -574,7 +510,7 @@
      inkscape:label="Calque 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(295.02014,203.18197)">
+     transform="translate(295.02014,251.26524)">
     <rect
        y="-33.926315"
        x="142.93034"
@@ -691,9 +627,9 @@
        style="fill:none;stroke:#000000;stroke-width:1.66368318;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect3465"
        width="600.69855"
-       height="610.58038"
+       height="658.66364"
        x="-294.18829"
-       y="-202.35013" />
+       y="-250.4334" />
     <rect
        style="opacity:0.41935485;fill:none;stroke:#000000;stroke-width:1.99999964;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:0.34117647;stroke-dasharray:7.99999907, 7.99999907;stroke-dashoffset:0"
        id="rect4285"
@@ -924,19 +860,19 @@
          id="flowPara3963"
          style="font-size:14px;text-align:start;text-anchor:start">Paired reads sequences</flowPara></flowRoot>    <rect
        y="-34.676315"
-       x="-151.81966"
+       x="-175.50774"
        height="14.026913"
-       width="173.51198"
+       width="212.40285"
        id="rect5511"
        style="fill:url(#radialGradient5591);fill-opacity:1;fill-rule:evenodd" />
     <flowRoot
        xml:space="preserve"
        style="font-size:40px;font-style:normal;font-weight:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
        id="flowRoot3965"
-       transform="translate(-148.14823,-23.185791)"><flowRegion
+       transform="translate(-174.14823,-23.185791)"><flowRegion
          id="flowRegion3967" /><flowPara
          style="font-size:14px;text-align:start;text-anchor:start"
-         id="flowPara3971">Fished reads sequences</flowPara></flowRoot>    <path
+         id="flowPara3971">Homologous reads sequences</flowPara></flowRoot>    <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
        d="m -68.55543,-18.02202 c 0,13.97655 0,26.31473 0,39.63979"
        id="path3973"
@@ -1259,5 +1195,52 @@
          style="font-size:14px;text-align:start;text-anchor:start"
          id="flowPara5023">Database</flowPara><flowPara
          id="flowPara5025"
-         style="font-size:14px;text-align:start;text-anchor:start">of reads</flowPara></flowRoot>  </g>
+         style="font-size:14px;text-align:start;text-anchor:start">of reads</flowPara></flowRoot>    <rect
+       style="fill:url(#radialGradient5683);fill-opacity:1;fill-rule:evenodd"
+       id="rect5665"
+       width="35.431244"
+       height="14.026913"
+       x="145.91742"
+       y="-71.097672" />
+    <rect
+       y="-70.524818"
+       x="-43.199818"
+       height="14.026913"
+       width="175.20854"
+       id="rect5667"
+       style="fill:url(#radialGradient5685);fill-opacity:1;fill-rule:evenodd" />
+    <flowRoot
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
+       id="flowRoot5671"
+       transform="translate(44.55502,-59.974539)"><flowRegion
+         id="flowRegion5673" /><flowPara
+         id="flowPara5675">Homologous reads retrieving</flowPara></flowRoot>    <flowRoot
+       transform="translate(163.70239,-60.526296)"
+       id="flowRoot5677"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
+       xml:space="preserve"><flowRegion
+         id="flowRegion5679" /><flowPara
+         style="font-size:10px"
+         id="flowPara5681">BLAST</flowPara></flowRoot>    <flowRoot
+       xml:space="preserve"
+       id="flowRoot5693"
+       style="font-size:20px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
+       transform="translate(-295.02014,-203.18197)"><flowRegion
+         id="flowRegion5695"><rect
+           id="rect5697"
+           width="277.18588"
+           height="28.284273"
+           x="169.70563"
+           y="-43.951012"
+           style="font-size:20px" /></flowRegion><flowPara
+         id="flowPara5699">apytram  principle</flowPara></flowRoot>    <rect
+       style="fill:none;stroke:#000000;stroke-opacity:1"
+       id="rect5701"
+       width="194.45436"
+       height="26.870058"
+       x="211.42493"
+       y="5.546452"
+       transform="translate(-295.02014,-251.26524)" />
+  </g>
 </svg>
