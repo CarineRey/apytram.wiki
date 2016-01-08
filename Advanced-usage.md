@@ -16,10 +16,14 @@ If you use the ```-tmp``` option, temporary files will not be deleted at the end
 ```
 
 ### Restart a job
-If you want to restart a job **IN CASE OR FAIL OR WHATEVER**, you can use the ```-i_start``` option only if the ```-tmp``` option was set for the job you want to restart.
+If you want to restart a job **IN CASE OR FAIL OR WHATEVER**, you can launch your command with the same temporary directory (``-tmp`` option ). In this case, apytram will see files have ever been generated and will not loose time to execute again time-consuming sub-commands as Trinity or Blast. apytram will begin again to work when it will not find a given temporary file.   
+
+### Add iterations to a job
+If you want to continue iteration for a job, you can use the ```-i_start``` option only if the ```-tmp``` option was set for the job you want to restart.
 ```
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -tmp $tmp_directory_name -i_start X
 ```
+apytram will begin new iteration from temporary files of the Xth iteration.
 
 ### Database building only
 In case you would only like to build a BLAST database out of your data, you can simply do this within apytram, omitting the ```-q``` option.
