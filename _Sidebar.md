@@ -3,7 +3,6 @@
     * [Get apytram](Installation#how-to-get-apytram)
     * [Check Dependencies](Installation#Installation#check-that-all-dependencies-are-satisfied)
     * [Dependencies](Installation#dependencies)
-
 * [How does apytram work?](How-does-apytram-work%3F)
     * [Summary](Summary)
     * [Example usage](Example usage)
