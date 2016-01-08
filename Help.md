@@ -1,12 +1,16 @@
-# Advanced use
-For the moment, it is the help message.
+### How to get help?
+```
+/path/to/apytram/apytram.py -h
+```
+
+The help message provides information on all the possible options.
 
 ```
 usage: apytram.py [-h] [--version] -d DATABASE -dt {single,paired} [-fa FASTA]
                   [-fq FASTQ] [-q QUERY] [-pep QUERY_PEP] [-i ITERATION_MAX]
                   [-i_start ITERATION_START] [-out OUTPUT_PREFIX] [-log LOG]
                   [-tmp TMP] [--keep_iterations] [--no_best_file]
-                  [--no_last_iter_file] [--stats] [--plot] [--plot_ali]
+                  [--only_best_file] [--stats] [--plot] [--plot_ali]
                   [-e EVALUE] [-id MIN_ID] [-mal MIN_ALI_LEN] [-len MIN_LEN]
                   [--required_coverage REQUIRED_COVERAGE] [--finish_all_iter]
                   [-flen FINAL_MIN_LEN] [-fid FINAL_MIN_ID]
@@ -66,7 +70,7 @@ Output Files:
   --no_best_file        By default, a fasta file (Outprefix.best.fasta)
                         containing only the best sequence is created. If this
                         option is used, it will NOT be created.
-  --no_last_iter_file   By default, a fasta file (Outprefix.fasta) containing
+  --only_best_file      By default, a fasta file (Outprefix.fasta) containing
                         all sequences from the last iteration is created. If
                         this option is used, it will NOT be created.
   --stats               Create files with statistics on each iteration.

@@ -1,34 +1,49 @@
-#Installing apytram
 ## Dependencies
-### Softwares (Must be available in the $PATH environment variable)
 
-*    Trinity >=v2.1 (Samtools  = v0.19, Java 1.7, bowtie)
+### Check that all dependencies are satisfied
 
-     ([Download Trinity here](https://github.com/trinityrnaseq/trinityrnaseq/releases))
+You can easily check if all dependencies are satisfied or which have to be installed by executing the **test_configuration.py** script which is located in the apytram directory.
 
-     ([Download Samtools here](https://sourceforge.net/projects/samtools/files/samtools/0.1.19/)) 
+In the apytram directory type:
+
+``` ./test_configuration.py ```
+ 
+ 
+### Programs 
+
+Note that the programs must be available in the $PATH environment variable. To add a program to the $PATH environment variable, type in your terminal:
+```
+PATH=/path/to/the/new/program/:$PATH
+```
+
+You can install these programs either by manual installation of each of them in following links or via a package management program when available **but you must verify the version.** Here, command lines are made for Debian/Ubuntu users which use the apt-get package management program but other programs can be used according your OS as synaptic, yum, macports ...
+
+
+*    Trinity >= **v2** (*with its dependencies:* **Samtools = v0.1.19-1**, **Java 1.7** *and Bowtie*)
+
+    [Download Trinity here](https://github.com/trinityrnaseq/trinityrnaseq/releases) (note that you have to set the path to the **folder** containing the Trinity executable, and not to the executable itself; for example ```PATH=/path/to/trinityrnaseq-2.1.1/:$PATH```)
+
+      -  ```sudo apt-get install samtools=0.1.19-1``` or [Download Samtools here](https://sourceforge.net/projects/samtools/files/samtools/0.1.19/)
+
+      -  ```sudo apt-get install bowtie``` or [Download Bowtie here](http://sourceforge.net/projects/bowtie-bio/files/bowtie/)
     
-*    Mafft >=v7
+*    Mafft **>= v7**
 
-     ([Download Mafft here](https://http://mafft.cbrc.jp/alignment/software/))
+     ```sudo apt-get install mafft``` or [Download Mafft here](https://http://mafft.cbrc.jp/alignment/software/)
 
-*    exonerate
+*    Exonerate
 
-     ([Download exonerate here](https://github.com/nathanweeks/exonerate))
+     ```sudo apt-get install exonerate``` or [Download Exonerate here](https://github.com/nathanweeks/exonerate)
 
-*    Blastplus
+*    BLAST+
 
-To add a software to the $PATH environment variable:
-```sh
-PATH=/path/to/the/software:$PATH
-```
+    ```sudo apt-get install ncbi-blast+``` or [Download BLAST+ here](http://www.ncbi.nlm.nih.gov/books/NBK52640/#chapter1.Downloading)
 
-You can also install these software via a package management program (e.g. aptitude, synaptic ...) but you must take care at the version.
 
-For example to install exonerate:
-```bash
-apt-get install exonerate
-```
 ### Python libraries
-*    pandas
-*    Matplolib >= 1.13
+
+To install Python modules, you can use ```pip``` command and install it by typing: ``` sudo apt-get install python-pip```. Then, install the 2 modules:
+
+*    pandas: type ```sudo pip install pandas```
+
+*    Matplotlib >= 1.13: type ```sudo pip install Matplotlib```
