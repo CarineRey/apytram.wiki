@@ -37,7 +37,7 @@ As the database building step is time consuming, if a BLAST database is already 
 
 Sequences in the query file (```-q``` option) will serve as the first reference sequences. *The possibility to use a multi-reference query file is still in testing.*
 
-#### A classical iteration (see Figure XX)
+#### A classical iteration
 
 1. Reads recruting (BLAST):
 
