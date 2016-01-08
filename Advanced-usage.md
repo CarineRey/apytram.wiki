@@ -36,7 +36,11 @@ In case you would only like to build a BLAST database out of your data, you can 
 
 A final filter (using the ```-fmal```, ```-fid``` and ```-flen``` options) can be applied on the reconstructed sequences to be more stringent than the threshold used during the iterative process.
 
-The reference sequence of a reconstructed sequence is the sequence from the query file that is the more homologous to it (according to Exonerate score, see "How does apytram work?"). **THIS IS NOT CLEAR FOR ME; WHAT HAPPENS WHEN YOU HAVE SEVERAL REFERENCES?**
+The reference sequence of a reconstructed sequence is the sequence from the query file that is the more homologous to it (according to Exonerate score, see "How does apytram work?").
+
+If there are several references, the filter will be different for each reference.
+For example, if there are a reference A and a reference B. Reconstructed sequences more homologous to A will be filtered according a filter calculated from A and reconstructed sequences more homologous to B will be filtered according a filter calculated from B.
+
 *    If you want to keep only reconstructed sequences that have a length superior to **X percent** of the reference sequence:
     ```
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X
