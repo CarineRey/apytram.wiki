@@ -1,6 +1,7 @@
 * [apytram Wiki Home](Home)
 * [Installation](https://github.com/CarineRey/apytram/wiki/Installation)
     * [Dependencies](Dependencies)
+    * [test]Dependencies#dependencies)
     * [Get apytram](Get apytram)
 * [How does apytram work?](How-does-apytram-work%3F)
     * [Summary](Summary)
