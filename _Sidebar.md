@@ -4,7 +4,6 @@
     * [Check Dependencies](Installation#check-that-all-dependencies-are-satisfied)
     * [Dependencies](Installation#dependencies)
 * [How to use apytram?](How-to-use-apytram%3F)
-    * [Summary](Summary)
     * [Example usage](Example usage)
     * [Advanced usage](Advanced usage)
     * [Output files](Output files)
