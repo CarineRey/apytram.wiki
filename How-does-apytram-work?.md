@@ -1,7 +1,7 @@
 # How does apytram work?
 
 ### Summary
-
+[[Documentation/Global_view_apytram.png]]
 
 apytram allows the assembly of sequences from RNA-seq data (paired-end or single-end) using one or more reference homologous sequences. The reference sequences can come from the species of interest or from a different species.
 
@@ -23,8 +23,6 @@ A basic run consists in (see [Iterative process section](https://github.com/Cari
 
 6. deciding if the assembly is better and if it's worth starting a new iteration (see the [Criteria to stop the iterative process section](https://github.com/CarineRey/apytram/wiki/How-does-apytram-work%3F#criteria-to-stop-the-iterative-process))
 
-
-[[Documentation/Global_view_apytram.svg]]
 ### Database building
 The RNA-seq data (a fastq or fasta file), given by the ```-fq``` or ```-fa``` option, is formatted into a BLAST database, whose name is given by the ```-d``` option.
 
