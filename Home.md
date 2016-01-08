@@ -41,7 +41,7 @@ user@bla:$ apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query
 user@bla:$ 
 ```
 
-and the output of this command will be 3 files (More options on the output files are specified in the [Output files section](here is the link)):
+and the output of this command will be 3 files (More options on the output files are specified in the [Output files section](https://github.com/CarineRey/apytram/wiki/Output%20files)):
 
 - A fasta file containing all the assembled sequences
 
