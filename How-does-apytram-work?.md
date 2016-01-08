@@ -19,7 +19,7 @@ A basic run consists in (see [Iterative process section](https://github.com/Cari
 
 4. using the contigs as the new reference for the next iteration (perform steps 1 to 3 with this new reference: obtention of longer contigs)
 
-5. comparing contigs from iteration 1 and iteration 2
+5. comparing contigs from iteration i and iteration i-1
 
 6. deciding if the assembly is better and if it's worth starting a new iteration (see the [Criteria to stop the iterative process section](https://github.com/CarineRey/apytram/wiki/How-does-apytram-work%3F#criteria-to-stop-the-iterative-process))
 
