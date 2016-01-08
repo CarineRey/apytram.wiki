@@ -77,7 +77,7 @@ If one of these criteria is completed during an iteration, the iterative process
 The following criteria are implemented as default settings : 
 *    The number of max iteration (```-i``` option) is reached.
 *    Recruted reads are the same as in the previous iteration.
-*    Reconstructed sequences at the end of an iteration are *almost* the same as after the previous iteration. *Almost* means each sequence of an iteration has a corresponding sequence in the previous iteration with at least 99% identity and 98% of its length **DEFAULT? CAN IT BE CHANGED? "EACH" SEQUENCE? Not only the best one?**.
+*    Reconstructed sequences at the end of an iteration are *almost* the same as after the previous iteration. *Almost* means each sequence of an iteration has a corresponding sequence in the previous iteration with at least 99% identity and 98% of its length. These threshold are by default and can not be changed. This criteria allows stopping iterations when Trinity assemblies differ of few bases.  
 *    The number of reconstructed sequences has not changed AND the total length, score and LargeCoverage of all reconstructed sequences have not been improved. *The use of the Largecoverage value in this step allows to keep iterating if the UTR in 5' and 3' are getting longer, even if the coding sequence does not.*
 
 If the ```--required_coverage``` option is used, the iterating process will stop if the *Strictcoverage* is superior to the Required_coverage.
@@ -100,7 +100,7 @@ Finally, several output files are written in your working directory:
 
 *    `$OUTPUT_PREFIX`**.best.fasta**:
 
-     A fasta file containing the reconstructed sequences of the last iteration with the best scores **WHAT DOES IT MEAN?**, and that pass the final filter.
+     A fasta file containing the best reconstructed sequences of the last iteration for each references of the query file. Thes sequences must have pass the final filter. The best sequence is determined by the best homology score calculated by Exonerate.
 
 
 *    `$OUTPUT_PREFIX`**.stats.pdf**:
