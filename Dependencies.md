@@ -1,13 +1,4 @@
 ## Dependencies
-
-### Check that all dependencies are satisfied
-
-You can easily check if all dependencies are satisfied or which have to be installed by executing the **test_configuration.py** script which is located in the apytram directory.
-
-In the apytram directory type:
-
-``` ./test_configuration.py ```
- 
  
 ### Programs 
 
@@ -47,3 +38,13 @@ To install Python modules, you can use ```pip``` command and install it by typin
 *    pandas: type ```sudo pip install pandas```
 
 *    Matplotlib >= 1.13: type ```sudo pip install Matplotlib```
+
+
+### Check that all dependencies are satisfied
+
+You can easily check if all dependencies are satisfied or which have to be installed by executing the **test_configuration.py** script which is located in the apytram directory.
+
+In the apytram directory type:
+
+``` ./test_configuration.py ```
+ 
