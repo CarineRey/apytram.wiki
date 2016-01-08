@@ -1,9 +1,15 @@
-#Installing apytram on Linux
-
+#Installing apytram
 Installing apytram on Linux has to be done in two steps. As apytram uses different programs, you first have to install those dependencies before installing apytram itself.
+## OS requirement
+apytram is made for command-line usage. It has been tested on Linux and Mac machine.
+### Debian/Ubuntu users
+This installation wiki is made for Debian/Ubuntu users. Command can just be copy and paste in your favorite terminal.
+
+### MacOS and CentOS users
+As this installation wiki is made for Debian/Ubuntu users, command line must be adapted. In fact, there are only package management program which must be change according to your OS (yum, macports, ...).
+
 
 ## How to get apytram?
-
 
 ### By command line
 This way is much faster. The command below will create in your current directory a directory named "apytram":
@@ -12,6 +18,7 @@ git clone https://github.com/CarineRey/apytram.git
 ```
 And you're done! :sunglasses:
 
+(If you don't have ``git``, you can find [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) installation instruction.)
 ### By downloading
 apytram is also available on GitHub [https://github.com/CarineRey/apytram](https://github.com/CarineRey/apytram). Click on the "Download ZIP" button once on that page.
 
@@ -33,7 +40,7 @@ Note that the programs must be available in the $PATH environment variable. To a
 PATH=/path/to/the/new/program/:$PATH
 ```
 
-You can install these programs either by manual installation of each of them in following links or via a package management program when available **but you must verify the version.** Here, command lines are made for Debian/Ubuntu users which use the apt-get package management program but other programs can be used according your OS as synaptic, yum, macports ...
+You can install these programs either by manual installation of each of them in following links or via a package management program when available **but you must verify the version.**
 
 
 *    Trinity >= **v2** (*with its dependencies:* **Samtools = v0.1.19-1**, **Java 1.7** *and Bowtie*)
