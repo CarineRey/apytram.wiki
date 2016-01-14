@@ -55,7 +55,7 @@ You can install these programs either by manual installation of each of them in 
     
 *    Mafft **>= v7**
 
-     ```sudo apt-get install mafft``` or <a href="https://mafft.cbrc.jp/alignment/software/" target="_blank">Download Mafft here</a>
+     ```sudo apt-get install mafft``` or <a href="http://mafft.cbrc.jp/alignment/software/" target="_blank">Download Mafft here</a>
 
 *    Exonerate
 
