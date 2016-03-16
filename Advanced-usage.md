@@ -7,7 +7,7 @@ apytram allows almost full customization by the user. Thus, there are many param
 - [Restart a job](#restart-a-job)
 - [Add iterations to a job](#add-iterations-to-a-job)
 - [Final filter](#final-filter)
-- [Use stranded data](#use-stranded data)
+- [Use stranded data](#use-stranded-data)
 
 ### Change the number of threads
 This can be set with the ```-threads $nb_threads``` option.
