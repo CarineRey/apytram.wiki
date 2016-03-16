@@ -3,7 +3,7 @@
 ## Run information
 The name of the log file containing run information can be changed using the ```-log``` option. 
 ```
-./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -log $log
+./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -log **$log**
 ```
 
 
