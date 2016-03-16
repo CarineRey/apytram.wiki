@@ -20,9 +20,9 @@ apytram allows the assembly of sequences from RNA-Seq data (paired-end or single
 
 To install apytram you need:
 *   First: to satisfy some dependencies -->
-[See here](https://github.com/CarineRey/apytram/wiki/Dependencies)
+[See here](https://github.com/CarineRey/apytram/wiki/Installation#dependencies)
 *    Second: to download apytram -->
-[See here](https://github.com/CarineRey/apytram/wiki/Get%20apytram)
+[See here](https://github.com/CarineRey/apytram/wiki/Installation#how-to-get-apytram)
 
 ###Simple usage
 The "power" of apytram resides in the customability of all parameters to satisfy user needs (for more information, see [Advanced usage](https://github.com/CarineRey/apytram/wiki/Advanced-usage)). However, for impatient users or preliminary tests, here is a command example: 
