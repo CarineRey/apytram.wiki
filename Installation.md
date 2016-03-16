@@ -34,6 +34,10 @@ In the apytram directory type:
 
 
 ## Dependencies
+
+### Python version
+
+apytram is written in python 2.
  
 ### Programs 
 
