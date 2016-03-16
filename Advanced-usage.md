@@ -3,11 +3,11 @@
 apytram allows almost full customization by the user. Thus, there are many parameters that can be set and the section below is a bit long! 
 
 - [Change the number of threads](#change-the-number-of-threads)
-- [Access to temporary files](#Access-to-temporary-files)
-- [Restart a job](#Restart-a-job)
-- [Add iterations to a job](#Add-iterations-to-a-job)
-- [Final filter](#Final-filter)
-- [Use stranded data](#Use-stranded data)
+- [Access to temporary files](#access-to-temporary-files)
+- [Restart a job](#restart-a-job)
+- [Add iterations to a job](#add-iterations-to-a-job)
+- [Final filter](#final-filter)
+- [Use stranded data](#use-stranded data)
 
 ### Change the number of threads
 This can be set with the ```-threads $nb_threads``` option.
