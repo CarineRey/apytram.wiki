@@ -25,12 +25,12 @@ To install apytram you need:
 [See here](https://github.com/CarineRey/apytram/wiki/Get%20apytram)
 
 ###Simple usage
-The "power" of apytram resides in the customability of all parameters to satisfy user needs (for more information, see [Advanced usage](https://github.com/CarineRey/apytram/wiki/Advance-use)). However, for impatient users or preliminary tests, here is a command example: 
+The "power" of apytram resides in the customability of all parameters to satisfy user needs (for more information, see [Advanced usage](https://github.com/CarineRey/apytram/wiki/Advanced-usage)). However, for impatient users or preliminary tests, here is a command example: 
 ```
 apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query_file_name
 ```
 
-with ```$db_type``` being ```single``` or```paired``` for un-stranded data or ```RF```,```FR```,```R``` or ```F``` for stranded data (see [here](https://github.com/CarineRey/apytram/wiki/Advance-use#use-stranded-data) for more details). 
+with ```$db_type``` being ```single``` or```paired``` for un-stranded data or ```RF```,```FR```,```R``` or ```F``` for stranded data (see [here](https://github.com/CarineRey/apytram/wiki/Advanced-usage#use-stranded-data) for more details). 
 
 The run will look like:
 ```
