@@ -30,7 +30,7 @@ The "power" of apytram resides in the customability of all parameters to satisfy
 apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query_file_name
 ```
 
-with ```$db_type``` being ```single``` or```paired``` for unstranded data or ```RF```,```FR``,```R``` or ```F`` for stranded data. 
+with ```$db_type``` being ```single``` or```paired``` for unstranded data or ```RF```,```FR```,```R``` or ```F``` for stranded data. 
 
 The run will look like:
 ```
