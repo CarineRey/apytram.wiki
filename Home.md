@@ -61,7 +61,7 @@ ATGATATATATTAGAGGAGAGACAGCAGCAGTATGA
     
 It can contain several sequences but they must be homologous because they will be treated together in a unique run. They can be for instance different transcript sequences for the same gene, incomplete coding sequences...
 
-If one of your reference contained a shared domain, all genes which shared this domain will be recruited. It is a logical consequences but it will increase considerably execution time of apytram. To avoid huge run of apytram, a time limit (2 hours) has been set up. This limit can be naturally increase. (see  [Advanced usage](https://github.com/CarineRey/apytram/wiki/Advance-use))
+If one of your reference contained a shared domain, all genes which shared this domain will be recruited. It is a logical consequences but it will increase considerably execution time of apytram. To avoid huge run of apytram, a time limit (2 hours) has been set up. This limit can be naturally increase. (see  [Advanced usage](https://github.com/CarineRey/apytram/wiki/Advanced-usage))
 
 
 ## Reference
