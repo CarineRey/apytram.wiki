@@ -24,7 +24,7 @@ As a result of an apytram run, several output files are written in your working 
 
 *    `$OUTPUT_PREFIX`**.best.fasta**:
 
-     A fasta file containing the reconstructed sequences of the last iteration with the best homology scores (according to exonerate), and that pass the final filter.
+     A fasta file containing the reconstructed sequences of the last iteration with the best homology scores with the bait sequence (according to exonerate), and that pass the final filter.
 
 ### Other output files that might be of interest
 
