@@ -4,6 +4,7 @@ apytram allows almost full customization by the user. Thus, there are many param
 
 - [Change the number of threads](#change-the-number-of-threads)
 - [Access to temporary files](#access-to-temporary-files)
+- [Use several input files](#use-several-input-rna-seq-files)
 - [Restart a job](#restart-a-job)
 - [Add iterations to a job](#add-iterations-to-a-job)
 - [Final filter](#final-filter)
@@ -20,6 +21,20 @@ By default, it is equal to 1.
 If you use the ```-tmp``` option, temporary files will not be deleted at the end of the job.
 ```
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -tmp $tmp_directory_name
+```
+### Use several input RNA-Seq files 
+
+You can give several space delimited file names to apytram with the option ```-fa``` and ```-fq```.
+The options ```-fa``` and ```-fq``` can not be give in a same time.
+
+* For several input files (```$fastq1 $fastq2 ...```) in fastq format containing the reads:
+```
+apytram.py --database $db_name -dt $db_type -fq $fastq1 $fastq2 -q $query_file_name
+```
+
+* For several input file (```$fasta1 $fasta2 ...```) in fasta format containing the reads:
+```
+apytram.py --database $db_name -dt $db_type -fa $fasta1 $fasta2 -q $query_file_name
 ```
 
 ### Restart a job
