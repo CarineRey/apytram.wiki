@@ -24,6 +24,9 @@ To install apytram you need:
 *    Second: to download apytram -->
 [See here](https://github.com/CarineRey/apytram/wiki/Installation#how-to-get-apytram)
 
+To get a test version of apytram with almost no instalation:
+*    Get the apytram docker container [here](How-to-get-a-test-version%3F#dockerhub)
+
 ###Simple usage
 The "power" of apytram resides in the customability of all parameters to satisfy user needs (for more information, see [Advanced usage](https://github.com/CarineRey/apytram/wiki/Advanced-usage)). However, for impatient users or preliminary tests, here is a command example:
 
