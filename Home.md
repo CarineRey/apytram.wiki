@@ -39,10 +39,10 @@ apytram.py --database $db_name -dt $db_type -fa $fasta_name -q $query_file_name
 
 with:
 * ```$db_type``` being "single" or "paired" for un-stranded data or "RF","FR","R" or "F" for stranded data (see [here](https://github.com/CarineRey/apytram/wiki/Advanced-usage#use-stranded-data) for more details)
-* ```$query_file_name``` is a fasta file containing one or more baits that will be used to capture reads before assembly.
+* ```$query_file_name``` is a fasta file containing one or more baits that will be used to capture reads before assembly. See below for more details.
 * ```$db_name``` is the localization of a BLAST formated read database which will be created by apytram if it do not exist.
 
-Several input files with the same format can be given to apytram. (see [here](https://github.com/CarineRey/apytram/wiki/Advanced-usage#use-stranded-data) for more details)
+Several input files with the same format can be given to apytram. (see [here](https://github.com/CarineRey/apytram/wiki/Advanced-usage#use-several-input-rna-seq-files) for more details)
 
 The run will look like:
 ```
