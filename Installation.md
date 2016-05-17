@@ -65,9 +65,9 @@ You can install these programs either by manual installation of each of them in 
 
      ```sudo apt-get install exonerate``` or <a href="https://github.com/nathanweeks/exonerate" target="_blank">Download Exonerate here</a>
 
-*    BLAST+
+*    BLAST+ **2.2.28-2**
 
-    ```sudo apt-get install ncbi-blast+``` or <a href="http://www.ncbi.nlm.nih.gov/books/NBK52640/#chapter1.Downloading" target="_blank">Download BLAST+ here</a>
+    ```sudo apt-get install ncbi-blast+=2.2.28-2``` or <a href="http://www.ncbi.nlm.nih.gov/books/NBK52640/#chapter1.Downloading" target="_blank">Download BLAST+ here</a>
 
 
 ### Python libraries
