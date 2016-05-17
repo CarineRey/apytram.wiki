@@ -30,7 +30,7 @@ The "power" of apytram resides in the customability of all parameters to satisfy
 apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query_file_name
 ```
 
-with ```$db_type``` being ```single``` or```paired``` for un-stranded data or ```RF```,```FR```,```R``` or ```F``` for stranded data (see [here](https://github.com/CarineRey/apytram/wiki/Advanced-usage#use-stranded-data) for more details). ```$fastq_name``` is one two files in fasta or fastq format containing the reads. ```$query_file_name``` is a fasta file containing one or more baits that will be used to capture reads before assembly.
+with ```$db_type``` being ```single``` or```paired``` for un-stranded data or ```RF```,```FR```,```R``` or ```F``` for stranded data (see [here](https://github.com/CarineRey/apytram/wiki/Advanced-usage#use-stranded-data) for more details). ```$fastq_name``` is a file in fastq format containing the reads. ```$query_file_name``` is a fasta file containing one or more baits that will be used to capture reads before assembly.
 
 The run will look like:
 ```
