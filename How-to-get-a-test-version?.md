@@ -2,7 +2,7 @@
 
 ## DockerHub
 
-apytram is available in a docker container.
+apytram is available in a docker container available in DockerHub.
 
 (If you don't have docker, you can find [here](https://docs.docker.com/linux/step_one/) installation instruction.)
 
