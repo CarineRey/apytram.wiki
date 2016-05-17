@@ -10,3 +10,5 @@
 * [How does apytram work?](How-does-apytram-work%3F)
 * [Help](Help)
 * [apytram FAQ] (apytram-FAQ)
+* [How to get a test version?](How-to-get-a-test-version%3F)
+     [Docker container](How-to-get-a-test-version%3F)
