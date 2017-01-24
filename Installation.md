@@ -34,6 +34,10 @@ In the apytram directory type:
 
 
 ## Dependencies
+
+### Python version
+
+apytram is written in python 2.
  
 ### Programs 
 
@@ -47,23 +51,23 @@ You can install these programs either by manual installation of each of them in 
 
 *    Trinity >= **v2** (*with its dependencies:* **Samtools = v0.1.19-1**, **Java 1.7** *and Bowtie*)
 
-    [Download Trinity here](https://github.com/trinityrnaseq/trinityrnaseq/releases) (note that you have to set the path to the **folder** containing the Trinity executable, and not to the executable itself; for example ```PATH=/path/to/trinityrnaseq-2.1.1/:$PATH```)
+    <a href="https://github.com/trinityrnaseq/trinityrnaseq/releases" target="_blank">Download Trinity here</a> (note that you have to set the path to the **folder** containing the Trinity executable, and not to the executable itself; for example ```PATH=/path/to/trinityrnaseq-2.1.1/:$PATH```)
 
-      -  ```sudo apt-get install samtools=0.1.19-1``` or [Download Samtools here](https://sourceforge.net/projects/samtools/files/samtools/0.1.19/)
+      -  ```sudo apt-get install samtools=0.1.19-1``` or <a href="https://sourceforge.net/projects/samtools/files/samtools/0.1.19/" target="_blank">Download Samtools here</a>
 
-      -  ```sudo apt-get install bowtie``` or [Download Bowtie here](http://sourceforge.net/projects/bowtie-bio/files/bowtie/)
+      -  ```sudo apt-get install bowtie``` or <a href="http://sourceforge.net/projects/bowtie-bio/files/bowtie/" target="_blank">Download Bowtie here</a>
     
 *    Mafft **>= v7**
 
-     ```sudo apt-get install mafft``` or [Download Mafft here](https://http://mafft.cbrc.jp/alignment/software/)
+     ```sudo apt-get install mafft``` or <a href="http://mafft.cbrc.jp/alignment/software/" target="_blank">Download Mafft here</a>
 
 *    Exonerate
 
-     ```sudo apt-get install exonerate``` or [Download Exonerate here](https://github.com/nathanweeks/exonerate)
+     ```sudo apt-get install exonerate``` or <a href="https://github.com/nathanweeks/exonerate" target="_blank">Download Exonerate here</a>
 
-*    BLAST+
+*    BLAST+ **2.2.28-2**
 
-    ```sudo apt-get install ncbi-blast+``` or [Download BLAST+ here](http://www.ncbi.nlm.nih.gov/books/NBK52640/#chapter1.Downloading)
+    ```sudo apt-get install ncbi-blast+=2.2.28-2``` or <a href="http://www.ncbi.nlm.nih.gov/books/NBK52640/#chapter1.Downloading" target="_blank">Download BLAST+ here</a>
 
 
 ### Python libraries

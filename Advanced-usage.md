@@ -2,6 +2,14 @@
 
 apytram allows almost full customization by the user. Thus, there are many parameters that can be set and the section below is a bit long! 
 
+- [Change the number of threads](#change-the-number-of-threads)
+- [Access to temporary files](#access-to-temporary-files)
+- [Use several input files](#use-several-input-rna-seq-files)
+- [Restart a job](#restart-a-job)
+- [Add iterations to a job](#add-iterations-to-a-job)
+- [Final filter](#final-filter)
+- [Use stranded data](#use-stranded-data)
+
 ### Change the number of threads
 This can be set with the ```-threads $nb_threads``` option.
 ```
@@ -13,6 +21,20 @@ By default, it is equal to 1.
 If you use the ```-tmp``` option, temporary files will not be deleted at the end of the job.
 ```
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -tmp $tmp_directory_name
+```
+### Use several input RNA-Seq files 
+
+You can give several space delimited file names to apytram with the option ```-fa``` and ```-fq```.
+The options ```-fa``` and ```-fq``` can not be give in a same time.
+
+* For several input files (```$fastq1 $fastq2 ...```) in fastq format containing the reads:
+```
+apytram.py --database $db_name -dt $db_type -fq $fastq1 $fastq2 -q $query_file_name
+```
+
+* For several input file (```$fasta1 $fasta2 ...```) in fasta format containing the reads:
+```
+apytram.py --database $db_name -dt $db_type -fa $fasta1 $fasta2 -q $query_file_name
 ```
 
 ### Restart a job
@@ -62,3 +84,21 @@ For example, if there are a reference A and a reference B. Reconstructed sequenc
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X -fid Y -fmal Z
     
     ```
+
+### Use stranded data
+
+This can be set with the ```-dt``` option.
+
+If you have stranded data, you can use RF, FR, F or R to specify your library type as defined by the [Trinity documentation](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Running%20Trinity).
+Extract of the Trinity documentation:
+```
+If you have strand-specific data, specify the library type. There are four library types:
+    Paired reads:
+        RF: first read (/1) of fragment pair is sequenced as anti-sense (reverse(R)), and second read (/2) is in the sense strand (forward(F)); typical of the dUTP/UDG sequencing method.
+        FR: first read (/1) of fragment pair is sequenced as sense (forward), and second read (/2) is in the antisense strand (reverse)
+
+    Unpaired (single) reads:
+        F: the single read is in the sense (forward) orientation
+        R: the single read is in the antisense (reverse) orientation
+```
+![](https://raw.githubusercontent.com/wiki/trinityrnaseq/trinityrnaseq/images/strand_specificity.jpg)

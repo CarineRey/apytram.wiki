@@ -6,16 +6,17 @@
 The help message provides information on all the possible options.
 
 ```
-usage: apytram.py [-h] [--version] -d DATABASE -dt {single,paired} [-fa FASTA]
-                  [-fq FASTQ] [-q QUERY] [-pep QUERY_PEP] [-i ITERATION_MAX]
+usage: apytram.py [-h] [--version] -d DATABASE -dt {single,paired,FR,RF,F,R}
+                  [-fa [FASTA [FASTA ...]]] [-fq [FASTQ [FASTQ ...]]]
+                  [-q QUERY] [-pep QUERY_PEP] [-i ITERATION_MAX]
                   [-i_start ITERATION_START] [-out OUTPUT_PREFIX] [-log LOG]
                   [-tmp TMP] [--keep_iterations] [--no_best_file]
                   [--only_best_file] [--stats] [--plot] [--plot_ali]
                   [-e EVALUE] [-id MIN_ID] [-mal MIN_ALI_LEN] [-len MIN_LEN]
-                  [--required_coverage REQUIRED_COVERAGE] [--finish_all_iter]
+                  [-required_coverage REQUIRED_COVERAGE] [--finish_all_iter]
                   [-flen FINAL_MIN_LEN] [-fid FINAL_MIN_ID]
                   [-fmal FINAL_MIN_ALI_LEN] [-threads THREADS]
-                  [-time_max TIME_MAX]
+                  [-memory MEMORY] [-time_max TIME_MAX]
 
 Run apytram.py on a fastq file to retrieve homologous sequences of bait
 sequences.
@@ -29,18 +30,27 @@ Required arguments:
                         Database prefix name. If a database with the same name
                         already exists, the existing database will be kept and
                         the database will NOT be rebuilt.
-  -dt {single,paired}, --database_type {single,paired}
-                        single or paired end RNA-seq data. WARNING: Paired
-                        read names must finished by 1 or 2.
+  -dt {single,paired,FR,RF,F,R}, --database_type {single,paired,FR,RF,F,R}
+                        single: single unstranded data ______________________
+                        paired: paired unstranded data ______________________
+                        RF: paired stranded data (/1 = reverse ; /2 = forward)
+                        FR: paired stranded data (/2 = reverse ; /1 = forward)
+                        F: single stranded data (reads = forward) ____________
+                        R: single stranded data (reads = reverse) ____________
+                        WARNING: Paired read names must finished by 1 or 2
 
 Input Files:
-  -fa FASTA, --fasta FASTA
+  -fa [FASTA [FASTA ...]], --fasta [FASTA [FASTA ...]]
                         Fasta formated RNA-seq data to build the database of
-                        reads
-  -fq FASTQ, --fastq FASTQ
+                        reads (only one file).
+  -fq [FASTQ [FASTQ ...]], --fastq [FASTQ [FASTQ ...]]
                         Fastq formated RNA-seq data to build the database of
-                        reads. (The fastq will be first converted to a fasta
-                        file. This process can require some time.
+                        reads (several space delimited fastq file names are
+                        allowed). WARNING: Paired read names must finished by
+                        1 or 2. (fastq files will be first converted to a
+                        fasta file. This process can require some time.)
+
+Query File:
   -q QUERY, --query QUERY
                         Fasta file (nucl) with homologous bait sequences which
                         will be treated together for the apytram run. If no
@@ -52,6 +62,8 @@ Input Files:
                         It will be used at the first iteration as bait
                         sequences to fish reads. It is compulsory to include
                         also the query in nucleotide format (-q option)
+
+Number of iterations:
   -i ITERATION_MAX, --iteration_max ITERATION_MAX
                         Maximum number of iterations. (Default 5)
   -i_start ITERATION_START, --iteration_start ITERATION_START
@@ -88,7 +100,7 @@ Thresholds for EACH ITERATION:
   -id MIN_ID, --min_id MIN_ID
                         Minimum identity percentage of a sequence with a query
                         on the length of their alignment so that the sequence
-                        is kept at the end of a iteration (Default 60)
+                        is kept at the end of a iteration (Default 50)
   -mal MIN_ALI_LEN, --min_ali_len MIN_ALI_LEN
                         Minimum alignment length of a sequence on a query to
                         be kept at the end of a iteration (Default 180)
@@ -97,7 +109,7 @@ Thresholds for EACH ITERATION:
                         iteration. (Default 200)
 
 Criteria to stop iteration:
-  --required_coverage REQUIRED_COVERAGE
+  -required_coverage REQUIRED_COVERAGE
                         Required coverage of a bait sequence to stop iteration
                         (Default: No threshold)
   --finish_all_iter     By default, iterations are stop if there is no
@@ -119,6 +131,7 @@ Thresholds for Final output files:
 
 Miscellaneous options:
   -threads THREADS      Number of available threads. (Default 1)
+  -memory MEMORY        Memory available for the assembly in Giga. (Default 1)
   -time_max TIME_MAX    Do not begin a new iteration if the job duration (in
                         seconds) has exceed this threshold. (Default 7200)
 ```

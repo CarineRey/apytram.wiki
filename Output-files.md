@@ -3,7 +3,7 @@
 ## Run information
 The name of the log file containing run information can be changed using the ```-log``` option. 
 ```
-./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -log LOG
+./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -log $LOG
 ```
 
 
@@ -12,7 +12,7 @@ The name of the log file containing run information can be changed using the ```
 As a result of an apytram run, several output files are written in your working directory. You can specify their name using the ```-out``` option. For instance:
 
 ```
-./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -out OUTPUT_PREFIX
+./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -out $OUTPUT_PREFIX
 ```
 
 ### Default output files
@@ -24,7 +24,7 @@ As a result of an apytram run, several output files are written in your working 
 
 *    `$OUTPUT_PREFIX`**.best.fasta**:
 
-     A fasta file containing the reconstructed sequences of the last iteration with the best scores **WHAT DOES IT MEAN?**, and that pass the final filter.
+     A fasta file containing the reconstructed sequences of the last iteration with the best homology scores with the bait sequence (according to exonerate), and that pass the final filter.
 
 ### Other output files that might be of interest
 
