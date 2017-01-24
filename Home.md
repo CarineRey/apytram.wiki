@@ -44,10 +44,10 @@ To install apytram you need:
 
 **Or** get a test version of apytram with almost no instalation:
 
-*    Get the apytram docker container more information --> [here](#How to get a test version)
+*    Get the apytram docker container more information --> [here](#how-to-get-a-test-version)
 
 ###Simple usage
-For impatient users or preliminary tests, here is some command examples, for more information, see [other example usage](#example-usage) or [Advanced usage](#Advanced-usage):
+For impatient users or preliminary tests, here is some command examples, for more information, see [other example usage](#example-usage-of-apytram) or [Advanced usage](#Advanced-usage):
 
 * For a **single input species** with a file (```$fastq_filename```) in **fastq** format containing the reads:
 ```
@@ -78,11 +78,10 @@ apytram.py -d $db_name1:SP1,$db_name2:SP2 -dt $db_type1:SP1,$db_type2:SP2 -fq $f
 
 with:
 
-* ```$db_type``` being "single" or "paired" for un-stranded data or "RF","FR","R" or "F" for stranded data (see [here](#Advanced-usage#use-stranded-data) for more details)
+* ```$db_type``` being "single" or "paired" for un-stranded data or "RF","FR","R" or "F" for stranded data (see [here](#use-stranded-data) for more details)
 * ```$query_filename``` is a fasta file containing one or more baits that will be used to capture reads before assembly. See below for more details.
 * ```$db_name``` is the localization of a BLAST formated read database which will be created by apytram if it do not exist.
 
-Several input files with the same format can be given to apytram. (see [here](#use-several-input-rna-seq-files) for more details)
 
 The run will look like:
 
@@ -94,7 +93,7 @@ user@linux:$ apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $que
 user@linux:$ 
 ```
 
-and the output of this command will be 3 files (More options on the output files are specified in the [Output files section](#Output%20files)):
+and the output of this command will be 3 files (More options on the output files are specified in the [Output files section](#Output-files)):
 
 - A fasta file containing all the assembled sequences
 
@@ -244,10 +243,10 @@ You can install these programs either by manual installation of each of them in 
 apytram allows the assembly of sequences from RNA-seq data (paired-end or single-end) using one or more reference homologous sequences. The reference sequences can come from the species of interest or from a different species.
 
 For this, the program will need:
-- a database: usually your RNA-Seq reads, formatted as a BLAST database (see [Database building section](#How-does-apytram-work%3F#database-building))
+- a database: usually your RNA-Seq reads, formatted as a BLAST database (see [Database building section](#database-building))
 - a query file in fasta format, with the homologous sequence(s) of your gene(s) of interest
 
-A basic run consists in (see [Iterative process section](#How-does-apytram-work%3F#iterative-process) for more detail):
+A basic run consists in (see [Iterative process section](#iterative-process) for more detail):
 
 1. aligning the query sequence(s) on the database
 
@@ -259,7 +258,7 @@ A basic run consists in (see [Iterative process section](#How-does-apytram-work%
 
 5. comparing contigs from iteration 1 and iteration 2
 
-6. deciding if the assembly is better and if it's worth starting a new iteration (see the [Criteria to stop the iterative process section](#How-does-apytram-work%3F#criteria-to-stop-the-iterative-process))
+6. deciding if the assembly is better and if it's worth starting a new iteration (see the [Criteria to stop the iterative process section](#criteria-to-stop-the-iterative-process))
 
 apytram allows almost full customization by the user. Thus, there are many parameters that can be set and the section below is a bit long! 
 
@@ -623,7 +622,7 @@ With the ```--keep_iterations``` option, a fasta file containing the reconstruct
 # How does apytram work?
 
 ### Principle
-[[Documentation/Global_view_apytram.png]]
+[][Documentation/Global_view_apytram.png]
 ### Summary
 apytram allows the assembly of sequences from RNA-seq data (paired-end or single-end) using one or more reference homologous sequences. The reference sequences can come from the species of interest or from a different species.
 
