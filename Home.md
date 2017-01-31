@@ -804,3 +804,6 @@ Allen, JM, DI Huang, QC Cronk, KP Johnson. aTRAM automated target restricted ass
 [Full-text link](http://www.ncbi.nlm.nih.gov/pubmed/25887972)
 
 
+### TODO
+
+* make a pypi distributable package (see https://pypi.python.org/pypi)
