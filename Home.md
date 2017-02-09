@@ -84,7 +84,7 @@ with:
 
 The run will look like:
 
-```
+```sh
 user@linux:$ apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query_file_name
 [Running in process...]
 [Warning messages may print, but they are no error. If real errors appear, the process will stop]
@@ -185,16 +185,26 @@ And you're done!
 
 ### Check that all dependencies are satisfied
 
-You can easily check if all dependencies are satisfied or which have to be installed by executing the **test_configuration.py** script which is located in the apytram directory.
+You can easily check if all dependencies are satisfied or which have to be installed by executing the **test_apytram_configuration.py** script which is located in the apytram directory.
 
 In the apytram directory type:
 
-``` ./test_configuration.py ```
+```sh
+ ./test_apytram_configuration.py
+```
 
 or
 
-``` make test ```
+```sh
+ make test
+```
 
+
+If you want to move ```apytram.py``` in another directory, don't forget to bring with it its libraries (the ApytramLib directory) or add the path of the ApytramLib directory in the ```PYTHONPATH```.
+For instance:
+```sh
+export PYTHONPATH=/path/to/ApytramLib:$PYTHONPATH
+```
 
 ### Installing dependencies 
 
@@ -210,8 +220,8 @@ To install Python modules, you can use ```pip``` command and install it by typin
 
 Note that the programs must be available in the $PATH environment variable. To add a program to the $PATH environment variable, type in your terminal:
 
-```
-PATH=/path/to/the/new/program/:$PATH
+```sh
+export PATH=/path/to/the/new/program/:$PATH
 ```
 
 You can install these programs either by manual installation of each of them in following links or via a package management program when available **but you must verify the version.**
@@ -245,7 +255,7 @@ You can install these programs either by manual installation of each of them in 
 This example is included in the apytram directory using a nucleotide query. It should run in about a dozen seconds.
 Code must be executed in the **parent directory** of apytram. Before running this example, [check that all dependencies are verified](#Dependencies) by executing the test_configuration.py script.
 
-```
+```sh
 cd /path/to/apytram/parent/directory/
 export OUT="exec_example"
 apytram/test_configuration.py
@@ -264,7 +274,7 @@ apytram/apytram.py -d $OUT/db/examplefq \
 
 In this example, apytram creates a new folder in your working directory named ```exec_example```. This folder contains several files, as specified by the command above.
 
-```
+```sh
 user@bla:~/path/to/apytram/exec_example/ ls -1
 apytram.ali.fasta
 apytram.ali.png
@@ -333,14 +343,16 @@ apytram allows almost full customization by the user. Thus, there are many param
 
 ### Change the number of threads
 This can be set with the ```-threads $nb_threads``` option.
-```
+
+```sh
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -threads $nb_threads
 ```
 By default, it is equal to 1.
 
 ### Access to temporary files
 If you use the ```-tmp``` option, temporary files will not be deleted at the end of the job.
-```
+
+```sh
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -tmp $tmp_directory_name
 ```
 ### Use RNA-Seq from several species
@@ -349,12 +361,14 @@ You can give several coma delimited file names to apytram with the option ```-fa
 The options ```-fa``` and ```-fq``` can not be give in a same time.
 
 * For **several species** using **fastq** formated files:
-```
+
+```sh
 apytram.py -d $db_name1:SP1,$db_name2:SP2 -dt $db_type1:SP1,$db_type2:SP2 -fq $fastq_filename1:SP1,$fastq_filename2:SP2 -q $query_file_name:Q1 -o $prefix
 ```
 
 * For **several species** using **fasta** formated files:
-```
+
+```sh
 apytram.py -d $db_name1:SP1,$db_name2:SP2 -dt $db_type1:SP1,$db_type2:SP2 -fq $fasta_filename1:SP1,$fasta_filename2:SP2 -q $query_file_name:Q1 -o $prefix
 ```
 
@@ -366,7 +380,7 @@ You can give several coma delimited file names to apytram with the option ```-q`
 You must specified each query name to build an output for each query.
 
 * For **several queries**:
-```
+```sh
 apytram.py -d $db_name:SP1 -dt $db_type:SP1 -fq $fastq_filename:SP1 -q $query_filename1:Q1,$query_filename2:Q2
 ```
 
@@ -375,7 +389,7 @@ If you want to restart a job **IN CASE OR FAIL OR WHATEVER**, you can launch you
 
 ### Add iterations to a job
 If you want to continue iteration for a job, you can use the ```-i_start``` option only if the ```-tmp```  and ```--keep_tmp``` options were set for the job you want to restart.
-```
+```sh
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -tmp $tmp_directory_name --keep_tmp -i_start X
 ```
 apytram will begin new iteration from temporary files of the Xth iteration.
@@ -383,7 +397,7 @@ apytram will begin new iteration from temporary files of the Xth iteration.
 ### Database building only
 In case you would only like to build a BLAST database out of your data, you can simply do this within apytram, omitting the ```-q``` option.
 
-```
+```sh
 ./apytram.py -d $db_name -t $db_type -fq $fastq_name
 ```
 
@@ -397,23 +411,23 @@ If there are several references, the filter will be different for each reference
 For example, if there are a reference A and a reference B. Reconstructed sequences more homologous to A will be filtered according a filter calculated from A and reconstructed sequences more homologous to B will be filtered according a filter calculated from B.
 
 *    If you want to keep only reconstructed sequences that have a length superior to **X percent** of the reference sequence:
-    ```
+    ```sh
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X
     ```
     
 *    If you want to keep only reconstructed sequences that have an identity percentage superior to **Y percent** with the reference sequence on the whole alignment length:
-    ```
+    ```sh
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -fid Y
     ```
     
 *    If you want to keep only reconstructed sequences that align on the reference on a length superior to **Z percent** of the reference sequence length:
-    ```
+    ```sh
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -fmal Z
     
     ```
     
 *   If you want to combine all these options, it's possible:
-    ```
+    ```sh
     ./apytram.py -d $db_name -t $db_type -fq $fastq_name -q $query_file_name -flen X -fid Y -fmal Z
     
     ```
@@ -474,7 +488,7 @@ You can look at the `$OUTPUT_PREFIX.stats.pdf` (--plot option) at the end the jo
 
 ## Run information
 The name of the log file containing run information can be changed using the ```-log``` option. 
-```
+```sh
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -log $LOG
 ```
 
@@ -483,7 +497,7 @@ The name of the log file containing run information can be changed using the ```
 
 As a result of an apytram run, several output files are written in your working directory. You can specify their name using the ```-out``` option. For instance:
 
-```
+```sh
 ./apytram.py -d $db_name -dt $db_type -fq $fastq_name -q $query_file_name -out $OUTPUT_PREFIX
 ```
 
@@ -662,7 +676,7 @@ Finally, several output files are written in your working directory:
 
 # How to get help?
 
-```
+```sh
 apytram.py -h
 ```
 
