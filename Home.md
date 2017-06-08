@@ -1,5 +1,7 @@
 # Automated ( PYthon implemented ) Target Restricted Assembly Method
-## apytram v2.0
+## apytram v1.1
+
+[![DOI](https://zenodo.org/badge/46939363.svg)](https://zenodo.org/badge/latestdoi/46939363)
 
 * [Preamble](#preamble)
 * [Quick start](#quick-start)
