@@ -1,8 +1,6 @@
 # Automated ( PYthon implemented ) Target Restricted Assembly Method
 ## apytram v1.1
 
-[![DOI](https://zenodo.org/badge/46939363.svg)](https://zenodo.org/badge/latestdoi/46939363)
-
 * [Preamble](#preamble)
 * [Quick start](#quick-start)
 * [Installing apytram](#installing-apytram)
@@ -15,6 +13,7 @@
     * [Output files](#output-files)
 * [How does apytram work?](#how-does-apytram-work)
 * [How to get help?](#how-to-get-help)
+* [Citing](#citing)
 
 
 
@@ -818,6 +817,14 @@ Miscellaneous options:
 ### Reference
 Allen, JM, DI Huang, QC Cronk, KP Johnson. aTRAM automated target restricted assembly method a fast method for assembling loci across divergent taxa from next-generation sequencing data. (2015) *BMC Bioinformatics*
 [Full-text link](http://www.ncbi.nlm.nih.gov/pubmed/25887972)
+
+
+### Citing
+
+Please refer to the Zenodo link below for citation information. [![DOI](https://zenodo.org/badge/46939363.svg)](https://zenodo.org/badge/latestdoi/46939363)
+
+> Rey Carine, Lorin Thibault, Sémon Marie, & Boussau Bastien. (2017, June 8). CarineRey/apytram: apytram v1.1. Zenodo. http://doi.org/10.5281/zenodo.804416
+
 
 
 ### TODO
