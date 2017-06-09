@@ -216,6 +216,8 @@ To install Python modules, you can use ```pip``` command and install it by typin
 *    pandas: type ```sudo pip install pandas```
 
 *    Matplotlib >= 1.13: type ```sudo pip install Matplotlib```
+
+*    Biopython : type ```sudo pip install biopython```
  
 #### External software 
 
@@ -240,9 +242,16 @@ You can install these programs either by manual installation of each of them in 
 
      ```sudo apt-get install mafft``` or <a href="http://mafft.cbrc.jp/alignment/software/" target="_blank">Download Mafft here</a>
 
-*    Exonerate
+*    Seqtk **>= 1.2**
 
-     ```sudo apt-get install exonerate``` or <a href="https://github.com/nathanweeks/exonerate" target="_blank">Download Exonerate here</a>
+Toolkit for processing sequences in FASTA/Q formats [https://github.com/lh3/seqtk](https://github.com/lh3/seqtk)
+
+    ``` sh
+    mkdir -p /home/user/bin/seqtk
+    git clone https://github.com/lh3/seqtk.git  /home/user/bin/seqtk
+    cd  /home/user/bin/seqtk
+    make
+    ```
 
 *    BLAST+ **2.2.28-2** or **2.6.0**
 
@@ -547,6 +556,11 @@ With the ```--keep_iterations``` option, a fasta file containing the reconstruct
 
 # How does apytram work?
 
+* [Simple view](#simple-view)
+* [Multiple species view](#multiple-species-view)
+
+## Simple view
+
 ### Principle
 
 ![Global view](https://github.com/CarineRey/apytram/wiki/Documentation/Global_view_apytram.png)
@@ -574,6 +588,7 @@ A basic run consists in (see [Iterative process section](#iterative-process) for
 6. deciding if the assembly is better and if it's worth starting a new iteration (see the [Criteria to stop the iterative process section](#criteria-to-stop-the-iterative-process))
 
 ### Database building
+
 The RNA-seq data (a fastq or fasta file), given by the ```-fq``` or ```-fa``` option, is formatted into a BLAST database, whose name is given by the ```-d``` option.
 
 The data type, paired or single end, must be given by the ```-dt``` option. If data is paired-end, all reads (1 and 2) must be concatenated in a single file. *WARNING: Paired read names must end with 1 or 2.*
@@ -602,12 +617,12 @@ Sequences in the query file (```-q``` option) will serve as the first reference 
      All reads found by BLAST (present in the temporary file) are assembled *de novo* by Trinity with default parameters. *Note that If the data contains paired-end reads, Trinity takes reads as paired reads.*
      
      
-3. Quality and filtering of reconstructed contigs (Exonerate):
+3. Quality and filtering of reconstructed contigs (Exonerate or Blast (faster)):
 
      Exonerate is used to align each assembled contig to the reference. The length of the contig, the length of the alignment with the reference, the percentage of identity and the alignment score are collected. Reconstructed sequences are filtered according to the options ```-id```, ```-mal``` and ```-len```. Contigs that pass all filters are used as reference for the next iteration.
      
      
-5. Comparison with previous iteration (Exonerate):
+5. Comparison with previous iteration (Exonerate or Blast (faster)):
      
      Exonerate is used to compare the reconstructed sequences of iteration *n+1* with iteration *n*. If the quality of the assembled seqeunce is not improved, the process is stopped.
      
@@ -673,6 +688,14 @@ Finally, several output files are written in your working directory:
 *    `$OUTPUT_PREFIX`**.ali.fasta**:
 
       Alignment that is used to generate the `$OUTPUT_PREFIX`**.ali.png** file.
+
+
+## Multiple species view
+
+### Principle
+
+![Global view](https://github.com/CarineRey/apytram/wiki/Documentation/Global_view_apytram_multiple_species.png)
+
 
 
 # How to get help?
