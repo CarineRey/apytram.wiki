@@ -12,6 +12,8 @@
     * [Advanced usage](#advanced-usage)
     * [Output files](#output-files)
 * [How does apytram work?](#how-does-apytram-work)
+    * [Simple view](#simple-view)
+    * [Multiple species view](#multiple-species-view)
 * [How to get help?](#how-to-get-help)
 * [Citing](#citing)
 
@@ -694,7 +696,7 @@ Finally, several output files are written in your working directory:
 
 ### Principle
 
-![Global view](https://github.com/CarineRey/apytram/wiki/Documentation/Global_view_apytram_multiple_species.png)
+![Global view](https://raw.githubusercontent.com/wiki/CarineRey/apytram/Documentation/Global_view_apytram_multi_species.png)
 
 
 
