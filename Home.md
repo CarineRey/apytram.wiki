@@ -33,7 +33,7 @@ The guide sequences can come from the species of interest or from a different sp
 
 # Quick start
 
-###Installing apytram
+### Installing apytram
 
 To install apytram you need:
 
@@ -46,7 +46,7 @@ To install apytram you need:
 
 *    Get the apytram docker container more information --> [here](#how-to-get-a-test-version)
 
-###Simple usage
+### Simple usage
 For impatient users or preliminary tests, here is some command examples, for more information, see [other example usage](#example-usage-of-apytram) or [Advanced usage](#Advanced-usage):
 
 * For a **single input species** with a file (```$fastq_filename```) in **fastq** format containing the reads:
@@ -815,7 +815,8 @@ Miscellaneous options:
 
 
 ### Reference
-Allen, JM, DI Huang, QC Cronk, KP Johnson. aTRAM automated target restricted assembly method a fast method for assembling loci across divergent taxa from next-generation sequencing data. (2015) *BMC Bioinformatics*
+
+> Allen, JM, DI Huang, QC Cronk, KP Johnson. aTRAM automated target restricted assembly method a fast method for assembling loci across divergent taxa from next-generation sequencing data. (2015) *BMC Bioinformatics*
 [Full-text link](http://www.ncbi.nlm.nih.gov/pubmed/25887972)
 
 
