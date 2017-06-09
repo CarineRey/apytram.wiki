@@ -549,7 +549,7 @@ With the ```--keep_iterations``` option, a fasta file containing the reconstruct
 
 ### Principle
 
-![](Documentation/Global_view_apytram.png)
+![Global view](https://github.com/CarineRey/apytram/wiki/Documentation/Global_view_apytram.png)
 
 ### Summary
 apytram allows the assembly of sequences from RNA-seq data (paired-end or single-end) using one or more reference homologous sequences. The reference sequences can come from the species of interest or from a different species.
@@ -618,7 +618,7 @@ Sequences in the query file (```-q``` option) will serve as the first reference 
     - a **Largecoverage** that represents the percentage of sites in the alignment with at least one representative in the reconstructed sequence(s) divided by the length of the reference so by definition it can be superior to 100.
 *Note that if there is not only one reference sequence, the first sequence in the reference file is took as reference for the coverage counter but all references are aligned.*
 
-    ![](Documentation/CoverageExplanation.png)
+    ![CoverageExplanation](https://github.com/CarineRey/apytram/wiki/Documentation/CoverageExplanation.png)
 
 At the end of an iteration, reconstructed sequence(s) become the reference sequences for the next iteration.
 
