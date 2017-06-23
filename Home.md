@@ -22,7 +22,7 @@
 # Preamble
 
 This software is inspired from aTRAM (see References) but was implemented in Python and internal strategies have been designed differently. 
-In particular, several species can be process together.
+In particular, several species can be processed together.
 
 ### Contact
 
@@ -30,7 +30,7 @@ Any question or suggestion on the program can be addressed to: carine.rey@ens-ly
 
 ### Why use apytram?
 
-apytram allows the assembly of sequences from RNA-Seq data (paired-end, single-end, stranded or not) using one or more guide sequences.
+apytram allows assembling sequences from RNA-Seq data (paired-end, single-end, stranded or not) using one or more guide sequences.
 The guide sequences can come from the species of interest or from a different species.
 
 # Quick start
@@ -46,10 +46,10 @@ To install apytram you need:
 
 **Or** get a test version of apytram with almost no instalation:
 
-*    Get the apytram docker container more information --> [here](#how-to-get-a-test-version)
+*    Get the apytram docker container; more information --> [here](#how-to-get-a-test-version)
 
 ### Simple usage
-For impatient users or preliminary tests, here is some command examples, for more information, see [other example usage](#example-usage-of-apytram) or [Advanced usage](#Advanced-usage):
+For impatient users or preliminary tests, here are some command examples. For more information, see [other example usage](#example-usage-of-apytram) or [Advanced usage](#Advanced-usage):
 
 * For a **single input species** with a file (```$fastq_filename```) in **fastq** format containing the reads:
 ```
@@ -90,7 +90,7 @@ The run will look like:
 ```sh
 user@linux:$ apytram.py --database $db_name -dt $db_type -fq $fastq_name -q $query_file_name
 [Running in process...]
-[Warning messages may print, but they are no error. If real errors appear, the process will stop]
+[Warning messages may appear, but they are not errors. If real errors appear, the process will stop]
 [...]
 user@linux:$ 
 ```
@@ -117,14 +117,14 @@ It can contain several sequences but they must be homologous because they will b
 
 If one of your reference contained a shared domain, all genes which shared this domain will be recruited.
 It is a logical consequences but it will increase considerably execution time of apytram.
-To avoid huge run of apytram, a time limit (2 hours) has been set up. This limit can be naturally increase. (see  [Advanced usage](#Advanced-usage))
+To avoid huge runs of apytram, a time limit (2 hours) has been set up. This limit can be increased. (see  [Advanced usage](#Advanced-usage))
 
 
 
 
 # Installing apytram
 
-Installing apytram on Linux has to be done in two steps. As apytram uses different external software, you have to install those dependencies and install apytram itself.
+Installing apytram on Linux has to be done in two steps. As apytram uses different external software, you have to install those dependencies and only then install apytram itself.
 
 ### Requirements
 #### OS
@@ -132,7 +132,7 @@ apytram is made for command-line usage. It has been tested on Linux and Mac mach
 
 * Debian/Ubuntu users:
 
-This installation wiki is made for Debian/Ubuntu users. Command can just be copy and paste in your favorite terminal.
+This installation wiki is made for Debian/Ubuntu users. Commands can just be copied and pasted in your favorite terminal.
 
 * MacOS and CentOS users:
 
@@ -159,7 +159,7 @@ And you're done!
 
 The -v option allows you to share a directory ($your_data) of your computer with the virtual environment in the docker container.
 
-apytram can be call directly in the docker container terminal.
+apytram can be called directly in the docker container terminal.
 
 Warning, the container is in development, if you have any problem don't hesitate to contact me (carine.rey@ens-lyon.fr).
 
@@ -203,7 +203,7 @@ or
 ```
 
 
-If you want to move ```apytram.py``` in another directory, don't forget to bring with it its libraries (the ApytramLib directory) or add the path of the ApytramLib directory in the ```PYTHONPATH```.
+If you want to move ```apytram.py``` to another directory, don't forget to bring with it its libraries (the ApytramLib directory) or add the path of the ApytramLib directory in the ```PYTHONPATH```.
 For instance:
 ```sh
 export PYTHONPATH=/path/to/ApytramLib:$PYTHONPATH
