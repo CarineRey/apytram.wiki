@@ -234,7 +234,7 @@ You can install these programs either by manual installation of each of them in 
 
 *    Trinity >= **v2.3** (*with its dependencies:* **Samtools = v0.1.19-1**, **Java 1.8** *and Bowtie2*)
 
-     - (Download Trinity here) [https://github.com/trinityrnaseq/trinityrnaseq/releases] (note that you have to set the path to the **folder** containing the Trinity executable, and not to the executable itself; for example ```PATH=/path/to/trinityrnaseq-2.3.0/:$PATH```)
+     - [Download Trinity here](https://github.com/trinityrnaseq/trinityrnaseq/releases) (note that you have to set the path to the **folder** containing the Trinity executable, and not to the executable itself; for example ```PATH=/path/to/trinityrnaseq-2.3.0/:$PATH```)
 
       -  ```sudo apt-get install samtools=0.1.19-1``` or <a href="https://sourceforge.net/projects/samtools/files/samtools/0.1.19/" target="_blank">Download Samtools here</a>
 
