@@ -259,6 +259,18 @@ Toolkit for processing sequences in FASTA/Q formats [https://github.com/lh3/seqt
 
     ```sudo apt-get install ncbi-blast+=2.2.28-2``` or <a href="http://www.ncbi.nlm.nih.gov/books/NBK52640/#chapter1.Downloading" target="_blank">Download BLAST+ here</a>
 
+*    TransDecoder **5.0.2**
+
+    ``` sh
+    mkdir -p /home/user/bin/TransDecoder
+    transdecoder_version=TransDecoder-v5.0.2
+    cd /home/user/bin/TransDecoder
+    wget https://github.com/TransDecoder/TransDecoder/archive/"$transdecoder_version".zip &&\
+    unzip "$transdecoder_version".zip  && rm "$transdecoder_version".zip && \
+    && cd /home/user/bin/TransDecoder/TransDecoder-"$transdecoder_version"/ && make
+    PATH=/home/user/bin/TransDecoder/TransDecoder-"$transdecoder_version"/:$PATH
+    ```
+
 # How to use apytram?
 
 ## Example usage of apytram
